@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos próprios do site (antes ficavam inline no <head> de index.html e index-en.html) */
+
+body {
+    background-color: #0B0F19;
+    color: #F9FAFB;
+    overflow-x: hidden;
+    caret-color: #38BDF8;
+}
+
+::selection {
+    background-color: rgba(56, 189, 248, 0.25);
+    color: #FFFFFF;
+}
+
+:focus-visible {
+    outline: 2px solid #38BDF8;
+    outline-offset: 2px;
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+.glass {
+    background: rgba(11, 15, 25, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Mobile: fundo quase sólido, sem backdrop-filter (26 cards com blur estouram a memória de GPU no iOS) */
+.glass-card {
+    background: linear-gradient(160deg, rgba(26, 34, 53, 0.85) 0%, rgba(15, 23, 42, 0.9) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+@media (min-width: 768px) {
+    .glass-card {
+        background: linear-gradient(160deg, rgba(26, 34, 53, 0.5) 0%, rgba(15, 23, 42, 0.6) 100%);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+    }
+}
+
+/* Brilhos de fundo: radial-gradient no lugar de filter: blur(130-150px), mesmo efeito com custo quase zero */
+.glow-a {
+    background: radial-gradient(ellipse closest-side at 45% 45%, rgba(6, 182, 212, 0.07) 0%, rgba(99, 102, 241, 0.035) 45%, rgba(99, 102, 241, 0.012) 75%, transparent 100%);
+}
+.glow-b {
+    background: radial-gradient(ellipse closest-side at 55% 45%, rgba(99, 102, 241, 0.06) 0%, rgba(6, 182, 212, 0.03) 45%, rgba(6, 182, 212, 0.01) 75%, transparent 100%);
+}
+
+/* Banner de cookies fica por cima do conteúdo: no mobile (sem blur) precisa ser sólido para o texto de trás não vazar */
+@media (max-width: 767px) {
+    #cookie-banner .glass-card {
+        background: #111827;
+    }
+}
+.glow-c {
+    background: radial-gradient(ellipse closest-side, rgba(6, 182, 212, 0.03) 0%, transparent 100%);
+}
+.glow-portfolio {
+    background: radial-gradient(circle closest-side, rgba(6, 182, 212, 0.05) 0%, transparent 100%);
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, #F8FAFC 20%, #38BDF8 70%, #818CF8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hover-lift {
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+}
+.hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+/* Só esconde para animar quando o JS está ativo (classe "js" no <html>); sem JS o conteúdo aparece normalmente */
+.js .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.js .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0B0F19;
+}
+::-webkit-scrollbar-thumb {
+    background: #1E293B;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+}
+
+.spinner {
+    border: 2.5px solid rgba(255,255,255,0.15);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border-left-color: #38BDF8;
+    animation: spin 0.8s linear infinite;
+    display: none;
+}
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+.btn-loading .spinner { display: inline-block; }
+.btn-loading .btn-text, .btn-loading svg:not(.spinner) { display: none; }
+
+/* Accessibility: Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto !important;
+    }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    .js .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+    .hover-lift:hover {
+        transform: none !important;
+    }
+}
+
+/* Brilho do rodapé (antes: blur-[120px]) */
+.glow-footer {
+    background: radial-gradient(ellipse closest-side at 50% 100%, rgba(6, 182, 212, 0.08) 0%, transparent 100%);
+}

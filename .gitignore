@@ -26,3 +26,5 @@ knowledge/
 
 DESIGN.md
 PRODUCT.md
+node_modules/
+assets/css/site.css

@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Imagens: cache de 1 semana no navegador (CSS/HTML seguem o padrão da Netlify, revalidando a cada visita)
+[[headers]]
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
