@@ -5,178 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Power BI consulting, Microsoft Fabric and Power Automate in São Paulo, Brazil. BI for mid-sized companies: dashboards, process automation and data connected to your ERP.">
     <title>Claryum | Power BI Consulting and Microsoft Fabric in São Paulo</title>
-    <link rel="icon" type="image/svg+xml" href="assets/img/ico-claryum.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Tailwind CSS via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        heading: ['Plus Jakarta Sans', 'sans-serif'],
-                    },
-                    colors: {
-                        dark: {
-                            900: '#0B0F19', // Deep dark
-                            800: '#111827', // Card dark
-                            700: '#1F2937', // Border/Hover dark
-                        },
-                        neon: {
-                            blue: '#38BDF8', // Cyan
-                            purple: '#818CF8', // Indigo
-                        }
-                    },
-                    backgroundImage: {
-                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-                        'hero-glow': 'conic-gradient(from 180deg at 50% 50%, #818CF833 0deg, #38BDF833 180deg, #818CF833 360deg)',
-                    },
-                    animation: {
-                        'fade-in-up': 'fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards',
-                    },
-                    keyframes: {
-                        fadeInUp: {
-                            '0%': { opacity: '0', transform: 'translateY(20px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <!-- Marca a página como "com JS" antes de pintar (usado pelo efeito .reveal) -->
+    <script>document.documentElement.classList.add('js');</script>
 
-    <!-- Custom CSS -->
-    <style>
-        body {
-            background-color: #0B0F19;
-            color: #F9FAFB;
-            overflow-x: hidden;
-            caret-color: #38BDF8;
-        }
-
-        ::selection {
-            background-color: rgba(56, 189, 248, 0.25);
-            color: #FFFFFF;
-        }
-
-        :focus-visible {
-            outline: 2px solid #38BDF8;
-            outline-offset: 2px;
-        }
-
-        .tabular-nums {
-            font-variant-numeric: tabular-nums;
-        }
-
-        .glass {
-            background: rgba(11, 15, 25, 0.75);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-        }
-
-        .glass-card {
-            background: linear-gradient(160deg, rgba(26, 34, 53, 0.5) 0%, rgba(15, 23, 42, 0.6) 100%);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
-        }
-
-        .text-gradient {
-            background: linear-gradient(135deg, #F8FAFC 20%, #38BDF8 70%, #818CF8 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .hover-lift {
-            transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
-        }
-        .hover-lift:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.12);
-        }
-
-        .reveal {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #0B0F19;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1E293B;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #334155;
-        }
-
-        .spinner {
-            border: 2.5px solid rgba(255,255,255,0.15);
-            width: 18px;
-            height: 18px;
-            border-radius: 50%;
-            border-left-color: #38BDF8;
-            animation: spin 0.8s linear infinite;
-            display: none;
-        }
-        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
-        
-        .btn-loading .spinner { display: inline-block; }
-        .btn-loading .btn-text, .btn-loading svg:not(.spinner) { display: none; }
-
-        /* Accessibility: Respect Reduced Motion Preferences */
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto !important;
-            }
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
-            .reveal {
-                opacity: 1 !important;
-                transform: none !important;
-                transition: none !important;
-            }
-            .hover-lift:hover {
-                transform: none !important;
-            }
-        }
-    </style>
+    <!-- CSS compilado (Tailwind CLI: npm run build) -->
+    <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body class="antialiased selection:bg-cyan-500/20 selection:text-white">
 
     <!-- Subtle Architectural Background Lighting (No flickering/pulsing orbs) -->
     <div class="fixed inset-0 z-[-1] overflow-hidden pointer-events-none" aria-hidden="true">
-        <div class="absolute top-[-10%] left-[15%] w-[650px] h-[500px] bg-gradient-to-br from-cyan-500/10 via-indigo-500/5 to-transparent rounded-full filter blur-[130px] opacity-70"></div>
-        <div class="absolute top-[35%] right-[-8%] w-[550px] h-[450px] bg-gradient-to-bl from-indigo-500/10 via-cyan-500/5 to-transparent rounded-full filter blur-[140px] opacity-60"></div>
-        <div class="absolute bottom-[-10%] left-[20%] w-[600px] h-[400px] bg-cyan-500/5 rounded-full filter blur-[150px] opacity-50"></div>
+        <div class="absolute top-[-10%] left-[15%] w-[650px] h-[500px] glow-a"></div>
+        <div class="absolute top-[35%] right-[-8%] w-[550px] h-[450px] glow-b"></div>
+        <div class="absolute bottom-[-10%] left-[20%] w-[600px] h-[400px] glow-c"></div>
     </div>
 
     <!-- Header / Navbar -->
     <header class="fixed top-0 w-full z-50 glass transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between">
             <a href="#" class="flex items-center gap-2 group">
-                <img src="assets/img/ico-claryum.svg" alt="Claryum Logo" width="32" height="32" class="w-8 h-8 transition-transform group-hover:scale-110">
+                <img src="assets/img/logo-claryum-64.png" alt="Claryum Logo" width="32" height="32" class="w-8 h-8 transition-transform group-hover:scale-110">
                 <span class="font-heading font-bold text-xl tracking-tight">Claryum</span>
             </a>
 
@@ -745,7 +601,7 @@
 
         <!-- Portfólio / Casos de Sucesso -->
         <section id="portfolio" class="py-24 relative overflow-hidden">
-            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-cyan-500/5 rounded-full blur-[140px] pointer-events-none"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] glow-portfolio pointer-events-none"></div>
             <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
                 <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
                     <div class="max-w-2xl">
@@ -970,12 +826,12 @@
 
     <!-- Footer -->
     <footer class="border-t border-white/10 bg-dark-900 pt-16 pb-8 relative overflow-hidden">
-        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-32 bg-cyan-500/10 blur-[120px] rounded-t-full pointer-events-none"></div>
+        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-32 glow-footer pointer-events-none"></div>
         <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                 <div class="md:col-span-2">
                     <a href="#" class="flex items-center gap-2 mb-4">
-                        <img src="assets/img/ico-claryum.svg" alt="Claryum Logo" width="32" height="32" class="w-8 h-8">
+                        <img src="assets/img/logo-claryum-64.png" alt="Claryum Logo" width="32" height="32" class="w-8 h-8">
                         <span class="font-heading font-bold text-xl tracking-tight text-white">Claryum</span>
                     </a>
                     <p class="text-slate-400 text-sm max-w-sm mb-6 leading-relaxed">Guiding organizations to their next operational tier through strategic consulting, advanced Business Intelligence, and decision-driven data engineering.</p>
