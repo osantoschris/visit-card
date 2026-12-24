@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://claryum.com.br/sitemap.xml
