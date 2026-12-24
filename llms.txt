@@ -1,0 +1,79 @@
+# Claryum
+
+> Consultoria em Power BI, Microsoft Fabric e Power Platform para empresas médias. A Claryum transforma dados dispersos (ERP, CRM e planilhas) em painéis, automações e governança. Tem base em São Paulo/SP e atende remotamente empresas de todo o Brasil. Slogan: "Clareza para decisões que importam".
+
+A Claryum foi fundada por Christian Oliveira. É especializada em tecnologias Microsoft: Power BI, Microsoft Fabric, Power Automate, Power Apps, SharePoint, Copilot Studio e Microsoft 365. Atende diretores, gestores e líderes de empresas médias e grandes que precisam de visão gerencial confiável, menos trabalho manual e decisões mais rápidas.
+
+Informações importantes:
+
+- O atendimento é remoto, para empresas de qualquer lugar do Brasil, com base em São Paulo/SP.
+- A Claryum não revende licenças Microsoft. O cliente contrata as licenças direto da Microsoft, e a Claryum implementa, configura e acompanha.
+- Os valores dos planos não são publicados. São definidos depois de um diagnóstico sem compromisso.
+- O site está em português e em inglês.
+
+## Serviços
+
+- [Consultoria Estratégica](https://claryum.com.br/#servicos): diagnóstico e arquitetura de dados no ecossistema Microsoft, com integração a ERPs de mercado como TOTVS, Sankhya e Omie, entre outros.
+- [Inovação & Tecnologia](https://claryum.com.br/#servicos): automação de processos internos e aplicativos para reduzir custos operacionais e trabalho manual, com Power Automate, Power Apps e Copilot Studio.
+- [Gestão de Dados (BI)](https://claryum.com.br/#servicos): estruturação e análise de dados em painéis interativos com Power BI e Microsoft Fabric.
+- Gestão de licenças e acessos do Microsoft 365: organização de usuários, licenças e permissões do ambiente Microsoft 365 da empresa.
+- Treinamentos: capacitação de equipes em Copilot, Power BI e Power Automate.
+
+## Soluções prontas (escopo fechado)
+
+- [Fechamento Express](https://claryum.com.br/#solucoes): para financeiro, BPO e contabilidade. Resolve o fechamento do mês que depende de planilhas, conciliação manual e da espera pelos números de cada área. Entrega DRE automatizada, conciliação de lançamentos e fechamento mensal acelerado. Tecnologia: Microsoft Fabric, Power BI e Power Automate.
+- [Benchmark de Unidades](https://claryum.com.br/#solucoes): para franquias e redes de varejo. Resolve unidades que reportam cada uma de um jeito, o que dificulta saber quais estão acima ou abaixo do padrão da rede. Entrega ranking de unidades, acompanhamento de metas e app de auditoria de padrão. Tecnologia: Power BI e Power Apps.
+
+## Soluções por setor
+
+- [Varejo & E-commerce](https://claryum.com.br/#setores): Painel de Margem por Canal e SKU, que mostra onde a margem é feita ou perdida, por canal de venda e por produto (Power BI e Microsoft Fabric). Agente de Reposição de Estoque, que avisa quando um produto está acabando e pede a aprovação da compra no Teams (Copilot Studio e Power Automate).
+- [Serviços Financeiros](https://claryum.com.br/#setores): Esteira de Crédito, que lê os documentos do cliente e conduz a proposta pelas etapas de análise (AI Builder, Power Apps e Power Automate). Painel de Inadimplência e Régua de Cobrança, que acompanha os atrasos e dispara os lembretes de cobrança no momento certo (Power BI e Power Automate).
+- [Indústria & Logística](https://claryum.com.br/#setores): Indicadores de Eficiência e Paradas, em que a operação registra as paradas em um app e a gestão acompanha a eficiência no painel (Power Apps e Power BI). Torre de Controle Logística, que reúne entregas, prazos e ocorrências em uma única visão (Microsoft Fabric e Power BI).
+- [Serviços B2B](https://claryum.com.br/#setores): Portal do Cliente, em que o cliente envia e acompanha documentos sem troca de e-mails (Power Pages). Triagem Documental Automatizada, que lê, classifica e encaminha os documentos recebidos para a área certa (AI Builder e Power Automate).
+
+## Tecnologias
+
+- Power BI: painéis e relatórios gerenciais com os números da empresa em um só lugar.
+- Microsoft Fabric: centraliza e trata dados de ERP, CRM e planilhas em uma base única.
+- Power Automate: automatiza rotinas e fluxos de aprovação.
+- Power Apps: aplicativos simples para campo, loja e chão de fábrica.
+- Copilot Studio: agentes que respondem perguntas e executam tarefas no Teams.
+- SharePoint e Microsoft 365: ambiente de colaboração, documentos, usuários e acessos da empresa.
+
+## Planos
+
+Os valores são definidos depois do diagnóstico.
+
+- [Essential](https://claryum.com.br/#pacotes) (entrada): para estruturar as primeiras rotinas analíticas. Inclui análise diagnóstica de dados, relatório gerencial mensal em Power BI e suporte técnico por e-mail.
+- [Plus](https://claryum.com.br/#pacotes) (crescimento): para empresas em expansão que precisam de acompanhamento semanal. Inclui dashboards interativos em Power BI, atualização semanal de bases e suporte consultivo prioritário.
+- [Premium](https://claryum.com.br/#pacotes) (avançado, o mais escolhido): BI e automação para operações complexas. Inclui BI corporativo em tempo real no Power BI, automação de processos críticos com Power Automate e consultor sênior dedicado.
+- [Exclusive](https://claryum.com.br/#pacotes) (enterprise): arquitetura sob medida para regras de negócio específicas. Inclui escopo 100% flexível, engenharia de dados dedicada no Microsoft Fabric, SLA executivo e governança.
+
+## Exemplos de aplicação
+
+Exemplos do tipo de problema que a Claryum resolve. Não são relatos de clientes nem resultados medidos.
+
+- Vendas e conversão (varejo e e-commerce): os dados de canais de tráfego e do CRM ficam separados, sem visão única do funil. A solução é uma arquitetura de dados com dashboard em tempo real que conecta canais e CRM.
+- Visibilidade financeira e conciliação (serviços financeiros): o fechamento contábil é lento e manual. A solução é um pipeline financeiro unificado, com painel executivo e DRE automatizada.
+- Eficiência operacional (indústria e logística): os dados de ERP legado e da logística não conversam entre si. A solução integra esses dados com rastreabilidade logística em tempo real.
+- Automação de rotinas (serviços B2B): o processamento de documentos depende de trabalho manual e retrabalho. A solução são rotinas automatizadas com regras de negócio customizadas.
+
+## Metodologia
+
+1. Discovery: mapeamento do modelo de negócio e identificação dos gargalos de dados.
+2. Arquitetura: desenho técnico da solução de BI, estruturação dos dados e definição das tecnologias.
+3. Implementação: desenvolvimento ágil, com validação constante de painéis e automações.
+4. Crescimento: entrega final, monitoramento contínuo dos resultados e treinamento da equipe.
+
+## Contato
+
+O primeiro passo é um diagnóstico sem compromisso, com avaliação preliminar da arquitetura de dados e da viabilidade.
+
+- [Formulário de diagnóstico](https://claryum.com.br/#contato)
+- E-mail: contato@claryum.com.br
+- Telefone e WhatsApp: +55 11 97813-8894 (horário comercial)
+- [LinkedIn](https://www.linkedin.com/company/claryum)
+
+## Optional
+
+- [English version of the website](https://claryum.com.br/index-en)

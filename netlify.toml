@@ -10,3 +10,9 @@
   for = "/assets/img/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# llms.txt: garante UTF-8 para os acentos aparecerem certo para os assistentes de IA
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
