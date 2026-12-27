@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#0B0F19" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)">
     <meta name="description" content="Consultoria Power BI, Microsoft Fabric e Power Automate em São Paulo. BI para empresas médias: painéis, automação de processos e dados integrados ao seu ERP.">
     <title>Claryum | Consultoria Power BI e Microsoft Fabric em São Paulo</title>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
@@ -12,9 +15,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Marca a página como "com JS" antes de pintar (usado pelo efeito .reveal) -->
-    <script>document.documentElement.classList.add('js');</script>
 
     <!-- CSS compilado (Tailwind CLI: npm run build) -->
     <link rel="stylesheet" href="assets/css/site.css">
@@ -40,8 +40,8 @@
                 <a href="#servicos" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Serviços</a>
                 <a href="#solucoes" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Soluções</a>
                 <a href="#tecnologia" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Tecnologia</a>
-                <a href="#pacotes" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Pacotes</a>
-                <a href="#portfolio" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Portfólio</a>
+                <a href="#pacotes" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Planos</a>
+                <a href="#exemplos" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Exemplos</a>
                 <a href="#processo" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Processo</a>
             </nav>
 
@@ -63,13 +63,13 @@
         </div>
         
         <!-- Mobile Navigation Menu Dropdown (Opaque solid dark surface to avoid bleed-through) -->
-        <div class="lg:hidden hidden bg-[#0E131F] border-b border-white/10 absolute top-20 left-0 w-full shadow-2xl transition-all" id="mobile-menu">
+        <div class="lg:hidden hidden bg-dark-800 border-b border-white/10 absolute top-20 left-0 w-full shadow-2xl transition-all" id="mobile-menu">
             <div class="px-6 py-6 flex flex-col gap-3">
                 <a href="#servicos" class="text-slate-200 font-medium py-2.5 px-3 rounded-xl hover:bg-white/5 hover:text-cyan-400 transition-colors">Serviços</a>
                 <a href="#solucoes" class="text-slate-200 font-medium py-2.5 px-3 rounded-xl hover:bg-white/5 hover:text-cyan-400 transition-colors">Soluções</a>
                 <a href="#tecnologia" class="text-slate-200 font-medium py-2.5 px-3 rounded-xl hover:bg-white/5 hover:text-cyan-400 transition-colors">Tecnologia</a>
-                <a href="#pacotes" class="text-slate-200 font-medium py-2.5 px-3 rounded-xl hover:bg-white/5 hover:text-cyan-400 transition-colors">Pacotes</a>
-                <a href="#portfolio" class="text-slate-200 font-medium py-2.5 px-3 rounded-xl hover:bg-white/5 hover:text-cyan-400 transition-colors">Portfólio</a>
+                <a href="#pacotes" class="text-slate-200 font-medium py-2.5 px-3 rounded-xl hover:bg-white/5 hover:text-cyan-400 transition-colors">Planos</a>
+                <a href="#exemplos" class="text-slate-200 font-medium py-2.5 px-3 rounded-xl hover:bg-white/5 hover:text-cyan-400 transition-colors">Exemplos</a>
                 <a href="#processo" class="text-slate-200 font-medium py-2.5 px-3 rounded-xl hover:bg-white/5 hover:text-cyan-400 transition-colors">Processo</a>
                 <div class="flex items-center justify-between py-3 px-3 border-t border-white/10 mt-1">
                     <span class="text-sm text-slate-400 font-medium">Idioma:</span>
@@ -83,200 +83,104 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <main>
-        <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex items-center min-h-[90vh]">
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">
-                <div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
-                    
-                    <div class="max-w-2xl animate-fade-in-up">
-                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-cyan-500/20 bg-cyan-500/5 backdrop-blur-md mb-6">
-                            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-                            <span class="text-xs font-semibold tracking-wider text-cyan-300 uppercase">BI para empresas médias · São Paulo</span>
-                        </div>
-                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold tracking-tight leading-[1.12] mb-6">
-                            Clareza para decisões que <span class="text-gradient">importam</span>.
-                        </h1>
-                        <p class="text-base sm:text-lg text-slate-300 mb-8 leading-relaxed font-normal max-w-xl">
-                            Transformamos dados dispersos em painéis, automações e governança, entregues em Power BI, Microsoft Fabric e Power Platform para empresas médias.
-                        </p>
+        <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-28">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
+                <div class="grid lg:grid-cols-12 gap-14 lg:gap-16 items-end">
+                    <div class="lg:col-span-7 animate-fade-in-up">
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold tracking-tight leading-[1.08] text-white mb-6">Clareza para decisões que importam.</h1>
+                        <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl mb-8">Consultoria de BI para empresas médias. Reunimos os dados do ERP, do CRM e das planilhas em painéis e automações com Power BI, Microsoft Fabric e Power Platform.</p>
                         <div class="flex flex-col sm:flex-row gap-4">
-                            <a href="#contato" class="inline-flex justify-center items-center px-7 py-3.5 text-sm font-semibold rounded-xl bg-white text-dark-900 hover:bg-slate-200 transition-all border border-white/20 shadow-lg shadow-black/40">
-                                Diagnóstico Estratégico de Dados
-                            </a>
-                            <a href="#solucoes" class="inline-flex justify-center items-center px-7 py-3.5 text-sm font-semibold rounded-xl border border-white/15 bg-white/5 text-white hover:bg-white/10 transition-all">
-                                Conhecer Soluções
-                            </a>
+                            <a href="#contato" class="inline-flex justify-center items-center px-7 py-3.5 text-sm font-semibold rounded-xl bg-white text-dark-900 hover:bg-slate-200 transition-colors">Pedir diagnóstico</a>
+                            <a href="#solucoes" class="inline-flex justify-center items-center px-7 py-3.5 text-sm font-semibold rounded-xl border border-white/15 text-white hover:bg-white/5 transition-colors">Ver soluções</a>
                         </div>
+                        <p class="mt-6 text-sm text-slate-400">Atendimento remoto para todo o Brasil, a partir de São Paulo.</p>
                     </div>
 
-                    <div class="relative lg:h-[580px] flex items-center justify-center animate-fade-in-up" style="animation-delay: 0.15s;">
-                        <!-- Executive BI Dashboard Card -->
-                        <div class="relative z-20 w-full max-w-md glass-card rounded-2xl p-6 hover-lift border border-white/10 shadow-2xl">
-                            <!-- Card Header -->
-                            <div class="flex items-center justify-between pb-4 mb-5 border-b border-white/10">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-9 h-9 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400">
-                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
-                                    </div>
-                                    <div>
-                                        <h3 class="font-heading font-semibold text-sm text-white">Painel Executivo Claryum</h3>
-                                        <p class="text-[11px] text-gray-400">Visão Gerencial Consolidada · Tempo Real</p>
-                                    </div>
-                                </div>
-                                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[11px] font-medium">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                                    Ativo & Validado
-                                </span>
+                    <div class="lg:col-span-5 animate-fade-in-up" style="animation-delay: 0.15s;">
+                        <dl class="border-t border-white/10">
+                            <div class="grid grid-cols-2 gap-6 py-3 border-b border-white/10">
+                                <dt class="text-xs font-medium text-slate-500">Hoje</dt>
+                                <dd class="text-xs font-medium text-cyan-400">Com a Claryum</dd>
                             </div>
-
-                            <!-- Executive KPIs -->
-                            <div class="grid grid-cols-2 gap-3 mb-5">
-                                <div class="p-3.5 rounded-xl bg-dark-900/60 border border-white/5">
-                                    <div class="text-[11px] text-gray-400 mb-1 flex items-center justify-between">
-                                        <span>Previsibilidade</span>
-                                        <span class="text-emerald-400 font-semibold">+18.4%</span>
-                                    </div>
-                                    <p class="text-xl font-heading font-bold text-white tracking-tight">R$ 4.28M</p>
-                                    <p class="text-[10px] text-gray-400 mt-0.5">Pipeline com 99.2% de acurácia</p>
-                                </div>
-                                <div class="p-3.5 rounded-xl bg-dark-900/60 border border-white/5">
-                                    <div class="text-[11px] text-gray-400 mb-1 flex items-center justify-between">
-                                        <span>Eficiência</span>
-                                        <span class="text-cyan-400 font-semibold">-72h/mês</span>
-                                    </div>
-                                    <p class="text-xl font-heading font-bold text-white tracking-tight">+34.8%</p>
-                                    <p class="text-[10px] text-gray-400 mt-0.5">Rotinas manuais otimizadas</p>
-                                </div>
+                            <div class="grid grid-cols-2 gap-6 py-4 border-b border-white/10">
+                                <dt class="text-sm text-slate-400 leading-relaxed">Planilhas trocadas por e-mail</dt>
+                                <dd class="text-sm text-white leading-relaxed">Um painel com os números da empresa</dd>
                             </div>
-
-                            <!-- Calibrated Metric Chart -->
-                            <div class="p-3.5 rounded-xl bg-dark-900/40 border border-white/5 mb-4">
-                                <div class="flex items-center justify-between text-[11px] text-gray-300 mb-3 font-medium">
-                                    <span>Evolução de Margem Operacional</span>
-                                    <span class="text-[10px] font-mono text-cyan-400">YTD 2026</span>
-                                </div>
-                                
-                                <div class="relative h-28 w-full flex items-end justify-between gap-3 pt-2 pb-2 border-b border-white/5">
-                                    <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end group cursor-default">
-                                        <span class="text-[9px] text-gray-400 group-hover:text-white transition-colors">18%</span>
-                                        <div class="w-full bg-slate-700/50 rounded-t h-[42%] group-hover:bg-slate-600 transition-colors"></div>
-                                        <span class="text-[10px] font-mono text-gray-400">Q1</span>
-                                    </div>
-                                    <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end group cursor-default">
-                                        <span class="text-[9px] text-gray-400 group-hover:text-white transition-colors">24%</span>
-                                        <div class="w-full bg-slate-700/60 rounded-t h-[56%] group-hover:bg-slate-600 transition-colors"></div>
-                                        <span class="text-[10px] font-mono text-gray-400">Q2</span>
-                                    </div>
-                                    <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end group cursor-default">
-                                        <span class="text-[9px] text-gray-400 group-hover:text-white transition-colors">31%</span>
-                                        <div class="w-full bg-cyan-600/40 rounded-t h-[74%] group-hover:bg-cyan-600/60 transition-colors"></div>
-                                        <span class="text-[10px] font-mono text-gray-400">Q3</span>
-                                    </div>
-                                    <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end group cursor-default">
-                                        <span class="text-[9px] text-cyan-400 font-bold">42%</span>
-                                        <div class="w-full bg-cyan-400 rounded-t h-[96%] shadow-[0_0_12px_rgba(56,189,248,0.25)]"></div>
-                                        <span class="text-[10px] font-mono text-cyan-400 font-bold">Q4</span>
-                                    </div>
-                                </div>
-                                <div class="flex items-center justify-between pt-2 text-[10px] text-gray-400">
-                                    <span>Integração: ERP & CRM Corporativo</span>
-                                    <span class="flex items-center gap-1 text-emerald-400 font-medium">
-                                        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                                        Governança & LGPD
-                                    </span>
-                                </div>
+                            <div class="grid grid-cols-2 gap-6 py-4 border-b border-white/10">
+                                <dt class="text-sm text-slate-400 leading-relaxed">Cada área com um número diferente</dt>
+                                <dd class="text-sm text-white leading-relaxed">Uma base única, ligada ao ERP</dd>
                             </div>
-
-                            <div class="flex items-center justify-between text-xs text-slate-400 px-1">
-                                <span>Status dos Pipelines</span>
-                                <span class="text-white font-medium">100% Sincronizados</span>
+                            <div class="grid grid-cols-2 gap-6 py-4 border-b border-white/10">
+                                <dt class="text-sm text-slate-400 leading-relaxed">Conferências e aprovações manuais</dt>
+                                <dd class="text-sm text-white leading-relaxed">Rotinas automáticas e aprovações no Teams</dd>
                             </div>
-                        </div>
+                        </dl>
                     </div>
                 </div>
             </div>
         </section>
 
 
-        <!-- Services -->
+        <!-- Serviços -->
         <section id="servicos" class="py-24 relative">
             <div class="max-w-7xl mx-auto px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                    <h2 class="text-3xl md:text-5xl font-heading font-bold mb-4">Nossos <span class="text-white">Serviços.</span></h2>
-                    <p class="text-gray-400">Atuamos nas camadas mais críticas do seu negócio para gerar resultados expressivos.</p>
+                <div class="max-w-2xl mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold tracking-tight text-white mb-4">O que fazemos</h2>
+                    <p class="text-slate-400 leading-relaxed">Três frentes de trabalho, todas no ecossistema Microsoft.</p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <!-- Serviço 1 -->
-                    <div class="glass-card rounded-3xl p-8 border border-white/5 hover:border-white/20 transition-colors group flex flex-col justify-between relative reveal">
-                        <div class="absolute right-0 top-0 w-48 h-48 bg-neon-blue/10 rounded-full blur-3xl group-hover:bg-neon-blue/20 transition-colors pointer-events-none"></div>
-                        <div>
-                            <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 text-neon-blue group-hover:scale-110 transition-transform">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
-                            </div>
-                            <h3 class="text-xl font-heading font-bold mb-3">Consultoria Estratégica</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed">Análises profundas do seu mercado para orientar os próximos passos da sua empresa com segurança e previsibilidade comercial. Diagnóstico e arquitetura de dados sobre o ecossistema Microsoft, integrando ERPs de mercado como TOTVS, Sankhya, Omie e outros.</p>
-                            <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologias">
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-cyan-400 bg-cyan-500/10 border border-cyan-500/20">Ecossistema Microsoft</li>
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-cyan-400 bg-cyan-500/10 border border-cyan-500/20">TOTVS</li>
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-cyan-400 bg-cyan-500/10 border border-cyan-500/20">Sankhya</li>
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-cyan-400 bg-cyan-500/10 border border-cyan-500/20">Omie</li>
-                            </ul>
-                        </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8">
+                    <div class="border-t border-white/10 pt-6">
+                        <h3 class="text-xl font-heading font-bold text-white mb-3">Consultoria Estratégica</h3>
+                        <p class="text-slate-400 leading-relaxed">Diagnóstico e arquitetura de dados. Ligamos ERPs como TOTVS, Sankhya e Omie a uma base organizada, pronta para análise.</p>
+                        <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologias">
+                                <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">TOTVS</li>
+                                <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Sankhya</li>
+                                <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Omie</li>
+                        </ul>
                     </div>
 
-                    <!-- Serviço 2 -->
-                    <div class="glass-card rounded-3xl p-8 border border-white/5 hover:border-white/20 transition-colors group flex flex-col justify-between relative reveal" style="transition-delay: 100ms;">
-                        <div class="absolute right-0 top-0 w-48 h-48 bg-neon-purple/10 rounded-full blur-3xl group-hover:bg-neon-purple/20 transition-colors pointer-events-none"></div>
-                        <div>
-                            <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 text-neon-purple group-hover:scale-110 transition-transform">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                            </div>
-                            <h3 class="text-xl font-heading font-bold mb-3">Inovação & Tecnologia</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed">Implementação de soluções modernas para otimizar processos internos, reduzir custos operacionais e aumentar a eficiência geral da equipe.</p>
-                            <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologias">
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-indigo-300 bg-indigo-500/10 border border-indigo-500/20">Power Automate</li>
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-indigo-300 bg-indigo-500/10 border border-indigo-500/20">Power Apps</li>
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-indigo-300 bg-indigo-500/10 border border-indigo-500/20">Copilot Studio</li>
-                            </ul>
-                        </div>
+                    <div class="border-t border-white/10 pt-6">
+                        <h3 class="text-xl font-heading font-bold text-white mb-3">Inovação & Tecnologia</h3>
+                        <p class="text-slate-400 leading-relaxed">Automação de rotinas internas e aplicativos sob medida, para reduzir trabalho manual e custo operacional.</p>
+                        <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologias">
+                                <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Automate</li>
+                                <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Apps</li>
+                                <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Copilot Studio</li>
+                        </ul>
                     </div>
 
-                    <!-- Serviço 3 -->
-                    <div class="glass-card rounded-3xl p-8 border border-white/5 hover:border-white/20 transition-colors group flex flex-col justify-between relative reveal" style="transition-delay: 200ms;">
-                        <div class="absolute right-0 top-0 w-48 h-48 bg-white/5 rounded-full blur-3xl group-hover:bg-white/10 transition-colors pointer-events-none"></div>
-                        <div>
-                            <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 text-white group-hover:scale-110 transition-transform">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
-                            </div>
-                            <h3 class="text-xl font-heading font-bold mb-3">Gestão de Dados (BI)</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed">Estruturação e análise de dados complexos com painéis interativos. Facilite tomadas de decisões rápidas baseadas em inteligência corporativa.</p>
-                            <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologias">
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power BI</li>
-                                <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Microsoft Fabric</li>
-                            </ul>
-                        </div>
+                    <div class="border-t border-white/10 pt-6">
+                        <h3 class="text-xl font-heading font-bold text-white mb-3">Gestão de Dados (BI)</h3>
+                        <p class="text-slate-400 leading-relaxed">Painéis interativos com os indicadores da empresa, atualizados a partir das fontes que vocês já usam.</p>
+                        <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologias">
+                                <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power BI</li>
+                                <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Microsoft Fabric</li>
+                        </ul>
                     </div>
                 </div>
+
+                <p class="mt-12 text-slate-400 leading-relaxed max-w-3xl">Também fazemos a gestão de licenças e acessos do Microsoft 365 e treinamos equipes em Copilot, Power BI e Power Automate.</p>
             </div>
         </section>
 
         <!-- Soluções Prontas -->
         <section id="solucoes" class="py-24 relative bg-dark-800/20 border-y border-white/5">
             <div class="max-w-7xl mx-auto px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                    <h2 class="text-3xl md:text-5xl font-heading font-bold mb-4">Soluções <span class="text-gradient">prontas</span>.</h2>
-                    <p class="text-gray-400">Duas ofertas com escopo fechado, construídas em Power BI, Microsoft Fabric, Power Automate e Power Apps.</p>
+                <div class="max-w-2xl mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold tracking-tight text-white mb-4">Soluções prontas</h2>
+                    <p class="text-slate-400 leading-relaxed">Duas ofertas com escopo fechado, construídas em Power BI, Microsoft Fabric, Power Automate e Power Apps.</p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-                    <div class="glass-card rounded-2xl p-8 border border-white/10 hover:border-cyan-400/40 transition-colors flex flex-col reveal">
-                        <span class="self-start text-[11px] font-mono font-semibold tracking-wider uppercase px-2.5 py-1 rounded-md mb-5 text-cyan-400 bg-cyan-500/10 border border-cyan-500/20">Financeiro · BPO · Contabilidade</span>
-                        <h3 class="text-2xl font-heading font-bold text-white mb-5">Fechamento Express</h3>
-                        <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">A dor</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="glass-card rounded-2xl p-8 border border-white/10 hover:border-cyan-400/40 transition-colors flex flex-col">
+                        <h3 class="text-2xl font-heading font-bold text-white mb-1">Fechamento Express</h3>
+                        <p class="text-sm text-slate-400 mb-6">Financeiro · BPO · Contabilidade</p>
+                        <p class="text-sm font-medium text-slate-400 mb-2">O problema</p>
                         <p class="text-sm text-slate-300 leading-relaxed mb-6">O fechamento do mês depende de planilhas, conciliação manual e de esperar cada área enviar seus números.</p>
-                        <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">O que você recebe</p>
+                        <p class="text-sm font-medium text-slate-400 mb-2">O que você recebe</p>
                         <ul class="space-y-3 mb-6">
                                 <li class="flex items-start gap-3 text-sm text-slate-300">
                                     <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
@@ -291,23 +195,23 @@
                                     <span>Fechamento mensal acelerado</span>
                                 </li>
                         </ul>
-                        <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Tecnologia</p>
+                        <p class="text-sm font-medium text-slate-400 mb-2">Tecnologia</p>
                         <ul class="flex flex-wrap gap-2 mb-8 flex-grow content-start" aria-label="Tecnologia usada">
-                            <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Microsoft Fabric</li>
-                            <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power BI</li>
-                            <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Automate</li>
+                            <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Microsoft Fabric</li>
+                            <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power BI</li>
+                            <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Automate</li>
                         </ul>
                         <a href="#contato" data-plan="Fechamento Express" data-message="Olá! Gostaria de conhecer o Fechamento Express e entender como ele seria aplicado na nossa empresa." class="btn-select-plan w-full text-center py-3.5 px-4 rounded-xl bg-white text-dark-900 hover:bg-slate-200 transition-all text-sm font-bold shadow-md">
                             Quero o Fechamento Express
                         </a>
                     </div>
 
-                    <div class="glass-card rounded-2xl p-8 border border-white/10 hover:border-cyan-400/40 transition-colors flex flex-col reveal" style="transition-delay: 80ms;">
-                        <span class="self-start text-[11px] font-mono font-semibold tracking-wider uppercase px-2.5 py-1 rounded-md mb-5 text-indigo-300 bg-indigo-500/10 border border-indigo-500/20">Franquias · Redes de varejo</span>
-                        <h3 class="text-2xl font-heading font-bold text-white mb-5">Benchmark de Unidades</h3>
-                        <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">A dor</p>
+                    <div class="glass-card rounded-2xl p-8 border border-white/10 hover:border-cyan-400/40 transition-colors flex flex-col">
+                        <h3 class="text-2xl font-heading font-bold text-white mb-1">Benchmark de Unidades</h3>
+                        <p class="text-sm text-slate-400 mb-6">Franquias · Redes de varejo</p>
+                        <p class="text-sm font-medium text-slate-400 mb-2">O problema</p>
                         <p class="text-sm text-slate-300 leading-relaxed mb-6">Cada unidade reporta de um jeito, e fica difícil saber quais estão acima ou abaixo do padrão da rede.</p>
-                        <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">O que você recebe</p>
+                        <p class="text-sm font-medium text-slate-400 mb-2">O que você recebe</p>
                         <ul class="space-y-3 mb-6">
                                 <li class="flex items-start gap-3 text-sm text-slate-300">
                                     <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
@@ -322,10 +226,10 @@
                                     <span>App de auditoria de padrão</span>
                                 </li>
                         </ul>
-                        <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Tecnologia</p>
+                        <p class="text-sm font-medium text-slate-400 mb-2">Tecnologia</p>
                         <ul class="flex flex-wrap gap-2 mb-8 flex-grow content-start" aria-label="Tecnologia usada">
-                            <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power BI</li>
-                            <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Apps</li>
+                            <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power BI</li>
+                            <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Apps</li>
                         </ul>
                         <a href="#contato" data-plan="Benchmark de Unidades" data-message="Olá! Gostaria de conhecer o Benchmark de Unidades e entender como ele seria aplicado na nossa rede." class="btn-select-plan w-full text-center py-3.5 px-4 rounded-xl bg-white text-dark-900 hover:bg-slate-200 transition-all text-sm font-bold shadow-md">
                             Quero o Benchmark de Unidades
@@ -339,95 +243,95 @@
         <!-- Soluções por Setor -->
         <section id="setores" class="py-24 relative">
             <div class="max-w-7xl mx-auto px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                    <h2 class="text-3xl md:text-5xl font-heading font-bold mb-4">Soluções por <span class="text-gradient">setor</span>.</h2>
-                    <p class="text-gray-400">Cada setor tem rotinas e indicadores próprios. Estas são as soluções que montamos para os setores em que atuamos.</p>
+                <div class="max-w-2xl mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold tracking-tight text-white mb-4">Soluções por setor</h2>
+                    <p class="text-slate-400 leading-relaxed">Cada setor tem rotinas e indicadores próprios. Estas são as soluções que montamos para os setores em que atuamos.</p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-                    <div class="glass-card rounded-2xl p-8 border border-white/10 reveal">
-                        <h3 class="inline-block text-[11px] font-mono font-semibold tracking-wider uppercase px-2.5 py-1 rounded-md mb-5 text-cyan-400 bg-cyan-500/10 border border-cyan-500/20">Varejo & E-commerce</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="glass-card rounded-2xl p-8 border border-white/10">
+                        <h3 class="text-xl font-heading font-bold text-white mb-4">Varejo & E-commerce</h3>
                         <div class="divide-y divide-white/10">
                             <div class="py-5 first:pt-0 last:pb-0">
                                 <h4 class="font-heading font-semibold text-white mb-1.5">Painel de Margem por Canal e SKU</h4>
                                 <p class="text-sm text-slate-400 leading-relaxed mb-3">Mostra onde a margem é feita ou perdida, por canal de venda e por produto.</p>
                                 <ul class="flex flex-wrap gap-2" aria-label="Tecnologia usada">
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power BI</li>
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Microsoft Fabric</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power BI</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Microsoft Fabric</li>
                                 </ul>
                             </div>
                             <div class="py-5 first:pt-0 last:pb-0">
                                 <h4 class="font-heading font-semibold text-white mb-1.5">Agente de Reposição de Estoque com aprovação no Teams</h4>
                                 <p class="text-sm text-slate-400 leading-relaxed mb-3">Avisa quando um produto está acabando e pede a aprovação da compra direto no Teams.</p>
                                 <ul class="flex flex-wrap gap-2" aria-label="Tecnologia usada">
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Copilot Studio</li>
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Automate</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Copilot Studio</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Automate</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
 
-                    <div class="glass-card rounded-2xl p-8 border border-white/10 reveal" style="transition-delay: 80ms;">
-                        <h3 class="inline-block text-[11px] font-mono font-semibold tracking-wider uppercase px-2.5 py-1 rounded-md mb-5 text-indigo-300 bg-indigo-500/10 border border-indigo-500/20">Serviços Financeiros</h3>
+                    <div class="glass-card rounded-2xl p-8 border border-white/10">
+                        <h3 class="text-xl font-heading font-bold text-white mb-4">Serviços Financeiros</h3>
                         <div class="divide-y divide-white/10">
                             <div class="py-5 first:pt-0 last:pb-0">
                                 <h4 class="font-heading font-semibold text-white mb-1.5">Esteira de Crédito com leitura de documentos</h4>
                                 <p class="text-sm text-slate-400 leading-relaxed mb-3">Lê os documentos do cliente e conduz a proposta pelas etapas de análise.</p>
                                 <ul class="flex flex-wrap gap-2" aria-label="Tecnologia usada">
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">AI Builder</li>
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Apps</li>
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Automate</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">AI Builder</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Apps</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Automate</li>
                                 </ul>
                             </div>
                             <div class="py-5 first:pt-0 last:pb-0">
                                 <h4 class="font-heading font-semibold text-white mb-1.5">Painel de Inadimplência e Régua de Cobrança</h4>
                                 <p class="text-sm text-slate-400 leading-relaxed mb-3">Acompanha os atrasos e dispara os lembretes de cobrança no momento certo.</p>
                                 <ul class="flex flex-wrap gap-2" aria-label="Tecnologia usada">
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power BI</li>
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Automate</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power BI</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Automate</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
 
-                    <div class="glass-card rounded-2xl p-8 border border-white/10 reveal">
-                        <h3 class="inline-block text-[11px] font-mono font-semibold tracking-wider uppercase px-2.5 py-1 rounded-md mb-5 text-slate-300 bg-white/10 border border-white/15">Indústria & Logística</h3>
+                    <div class="glass-card rounded-2xl p-8 border border-white/10">
+                        <h3 class="text-xl font-heading font-bold text-white mb-4">Indústria & Logística</h3>
                         <div class="divide-y divide-white/10">
                             <div class="py-5 first:pt-0 last:pb-0">
                                 <h4 class="font-heading font-semibold text-white mb-1.5">Indicadores de Eficiência e Paradas</h4>
                                 <p class="text-sm text-slate-400 leading-relaxed mb-3">A operação registra as paradas em um app e a gestão acompanha a eficiência no painel.</p>
                                 <ul class="flex flex-wrap gap-2" aria-label="Tecnologia usada">
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Apps</li>
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power BI</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Apps</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power BI</li>
                                 </ul>
                             </div>
                             <div class="py-5 first:pt-0 last:pb-0">
                                 <h4 class="font-heading font-semibold text-white mb-1.5">Torre de Controle Logística</h4>
                                 <p class="text-sm text-slate-400 leading-relaxed mb-3">Reúne entregas, prazos e ocorrências em uma única visão.</p>
                                 <ul class="flex flex-wrap gap-2" aria-label="Tecnologia usada">
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Microsoft Fabric</li>
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power BI</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Microsoft Fabric</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power BI</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
 
-                    <div class="glass-card rounded-2xl p-8 border border-white/10 reveal" style="transition-delay: 80ms;">
-                        <h3 class="inline-block text-[11px] font-mono font-semibold tracking-wider uppercase px-2.5 py-1 rounded-md mb-5 text-emerald-400 bg-emerald-500/10 border border-emerald-500/20">Serviços B2B</h3>
+                    <div class="glass-card rounded-2xl p-8 border border-white/10">
+                        <h3 class="text-xl font-heading font-bold text-white mb-4">Serviços B2B</h3>
                         <div class="divide-y divide-white/10">
                             <div class="py-5 first:pt-0 last:pb-0">
                                 <h4 class="font-heading font-semibold text-white mb-1.5">Portal do Cliente para envio de documentos</h4>
                                 <p class="text-sm text-slate-400 leading-relaxed mb-3">O cliente envia e acompanha seus documentos em um portal próprio, sem troca de e-mails.</p>
                                 <ul class="flex flex-wrap gap-2" aria-label="Tecnologia usada">
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Pages</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Pages</li>
                                 </ul>
                             </div>
                             <div class="py-5 first:pt-0 last:pb-0">
                                 <h4 class="font-heading font-semibold text-white mb-1.5">Triagem Documental Automatizada</h4>
                                 <p class="text-sm text-slate-400 leading-relaxed mb-3">Lê, classifica e encaminha os documentos recebidos para a área certa.</p>
                                 <ul class="flex flex-wrap gap-2" aria-label="Tecnologia usada">
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">AI Builder</li>
-                                    <li class="text-[11px] font-mono font-semibold tracking-wider px-2.5 py-1 rounded-md text-slate-300 bg-white/10 border border-white/15">Power Automate</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">AI Builder</li>
+                                    <li class="text-xs font-medium px-2.5 py-1 rounded-md text-slate-300 bg-white/5 border border-white/10">Power Automate</li>
                                 </ul>
                             </div>
                         </div>
@@ -439,13 +343,13 @@
 
         <!-- Tecnologia -->
         <section id="tecnologia" class="py-24 relative border-t border-white/5">
-            <div class="max-w-4xl mx-auto px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-12 reveal">
-                    <h2 class="text-3xl md:text-5xl font-heading font-bold mb-4">Nossa <span class="text-gradient">Tecnologia</span>.</h2>
-                    <p class="text-gray-400">Trabalhamos no ecossistema Microsoft. Cada ferramenta resolve um problema específico da sua operação.</p>
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold tracking-tight text-white mb-4">Ferramentas que usamos</h2>
+                    <p class="text-slate-400 leading-relaxed">Trabalhamos no ecossistema Microsoft. Cada ferramenta resolve um problema específico da sua operação.</p>
                 </div>
 
-                <div class="glass-card rounded-2xl border border-white/10 reveal">
+                <div class="glass-card rounded-2xl border border-white/10 max-w-4xl">
                     <dl class="divide-y divide-white/10">
                         <div class="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-8 px-6 md:px-8 py-5">
                             <dt class="font-heading font-bold text-white md:w-52 shrink-0">Power BI</dt>
@@ -475,18 +379,17 @@
         <!-- Packages / Planos -->
         <section id="pacotes" class="py-24 relative bg-dark-800/20">
             <div class="max-w-7xl mx-auto px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                    <h2 class="text-3xl md:text-5xl font-heading font-bold mb-4">Planos e <span class="text-gradient">Pacotes</span>.</h2>
-                    <p class="text-gray-400">Escolha o nível de acompanhamento ideal para o momento da sua empresa.</p>
+                <div class="max-w-2xl mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold tracking-tight text-white mb-4">Planos</h2>
+                    <p class="text-slate-400 leading-relaxed">Quatro níveis de acompanhamento. O valor é definido depois do diagnóstico, de acordo com o escopo.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
                     
                     <!-- Essential -->
-                    <div class="glass-card rounded-2xl p-7 border border-white/10 flex flex-col hover-lift reveal">
+                    <div class="glass-card rounded-2xl p-7 border border-white/10 flex flex-col">
                         <div class="mb-4">
-                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Entrada</span>
-                            <h3 class="text-2xl font-heading font-bold text-white mt-1">Essential</h3>
+                            <h3 class="text-2xl font-heading font-bold text-white">Essential</h3>
                             <p class="text-xs text-slate-400 mt-2 leading-relaxed min-h-[36px]">Ideal para estruturar as primeiras rotinas analíticas e relatórios gerenciais.</p>
                         </div>
                         <ul class="space-y-3.5 mb-8 flex-grow border-t border-white/5 pt-5">
@@ -509,23 +412,22 @@
                     </div>
 
                     <!-- Plus -->
-                    <div class="glass-card rounded-2xl p-7 border border-white/10 flex flex-col hover-lift reveal" style="transition-delay: 80ms;">
+                    <div class="glass-card rounded-2xl p-7 border border-white/10 flex flex-col">
                         <div class="mb-4">
-                            <span class="text-xs font-semibold text-indigo-300 uppercase tracking-wider">Crescimento</span>
-                            <h3 class="text-2xl font-heading font-bold text-white mt-1">Plus</h3>
+                            <h3 class="text-2xl font-heading font-bold text-white">Plus</h3>
                             <p class="text-xs text-slate-400 mt-2 leading-relaxed min-h-[36px]">Para empresas em expansão que exigem agilidade e acompanhamento semanal.</p>
                         </div>
                         <ul class="space-y-3.5 mb-8 flex-grow border-t border-white/5 pt-5">
                             <li class="flex items-start gap-3 text-sm text-slate-300">
-                                <svg class="w-4 h-4 text-indigo-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Dashboards interativos em Power BI</span>
                             </li>
                             <li class="flex items-start gap-3 text-sm text-slate-300">
-                                <svg class="w-4 h-4 text-indigo-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Atualização semanal de bases</span>
                             </li>
                             <li class="flex items-start gap-3 text-sm text-slate-300">
-                                <svg class="w-4 h-4 text-indigo-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Suporte consultivo prioritário</span>
                             </li>
                         </ul>
@@ -535,13 +437,12 @@
                     </div>
 
                     <!-- Premium (Highlight) -->
-                    <div class="glass-card rounded-2xl p-7 border border-cyan-400/60 relative flex flex-col hover-lift reveal transform md:-translate-y-3 shadow-xl bg-slate-900/90" style="transition-delay: 160ms;">
-                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-cyan-400 text-dark-900 text-[11px] font-bold px-3.5 py-1 rounded-full uppercase tracking-wider shadow-sm">
-                            Mais Escolhido
+                    <div class="glass-card rounded-2xl p-7 border border-cyan-400/60 relative flex flex-col transform md:-translate-y-3 shadow-xl bg-slate-900/90">
+                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-cyan-400 text-dark-900 text-xs font-semibold px-3 py-1 rounded-full">
+                            Recomendado
                         </div>
                         <div class="mb-4">
-                            <span class="text-xs font-semibold text-cyan-400 uppercase tracking-wider">Avançado</span>
-                            <h3 class="text-2xl font-heading font-bold text-white mt-1">Premium</h3>
+                            <h3 class="text-2xl font-heading font-bold text-white">Premium</h3>
                             <p class="text-xs text-slate-300 mt-2 leading-relaxed min-h-[36px]">Solução completa de BI em tempo real e automação para operações complexas.</p>
                         </div>
                         <ul class="space-y-3.5 mb-8 flex-grow border-t border-white/10 pt-5">
@@ -564,10 +465,9 @@
                     </div>
 
                     <!-- Exclusive -->
-                    <div class="glass-card rounded-2xl p-7 border border-white/10 flex flex-col hover-lift reveal" style="transition-delay: 240ms;">
+                    <div class="glass-card rounded-2xl p-7 border border-white/10 flex flex-col">
                         <div class="mb-4">
-                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Enterprise</span>
-                            <h3 class="text-2xl font-heading font-bold text-white mt-1">Exclusive</h3>
+                            <h3 class="text-2xl font-heading font-bold text-white">Exclusive</h3>
                             <p class="text-xs text-slate-400 mt-2 leading-relaxed min-h-[36px]">Arquitetura 100% sob medida para modelos de negócio com regras específicas.</p>
                         </div>
                         <ul class="space-y-3.5 mb-8 flex-grow border-t border-white/5 pt-5">
@@ -593,111 +493,105 @@
             </div>
         </section>
 
-        <!-- Portfólio / Casos de Sucesso -->
-        <section id="portfolio" class="py-24 relative overflow-hidden">
-            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] glow-portfolio pointer-events-none"></div>
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-                <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
-                    <div class="max-w-2xl">
-                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 mb-3">
-                            <span class="text-xs font-semibold text-slate-300 uppercase tracking-wider">Resultados Comprovados</span>
-                        </div>
-                        <h2 class="text-3xl md:text-5xl font-heading font-bold mb-3 text-white">Casos de <span class="text-gradient">Sucesso</span>.</h2>
-                        <p class="text-slate-400 text-base">Metodologia e engenharia de dados aplicadas para destravar gargalos e acelerar resultados corporativos.</p>
-                    </div>
+        <!-- Exemplos de aplicação -->
+        <section id="exemplos" class="py-24 relative">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold tracking-tight text-white mb-4">Exemplos de aplicação</h2>
+                    <p class="text-slate-400 leading-relaxed">Problemas que aparecem com frequência e como os resolvemos. São exemplos do tipo de trabalho que fazemos, não relatos de clientes.</p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    
-                    <!-- Case 1 -->
-                    <div class="glass-card p-8 rounded-2xl border border-white/10 reveal group hover:border-cyan-400/40 transition-colors">
-                        <div class="flex items-center justify-between mb-6">
-                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
-                            </div>
-                            <span class="text-[11px] font-mono font-semibold tracking-wider text-cyan-400 uppercase bg-cyan-500/10 border border-cyan-500/20 px-2.5 py-1 rounded-md">Varejo & E-commerce</span>
+                <div class="border-b border-white/10">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 py-8 border-t border-white/10">
+                        <div class="md:col-span-4">
+                            <h3 class="text-lg font-heading font-bold text-white">Vendas e conversão</h3>
+                            <p class="text-sm text-slate-500 mt-1">Varejo e e-commerce</p>
                         </div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">Otimização de Vendas & Conversão</h3>
-                        <p class="text-slate-400 leading-relaxed text-sm">Desenvolvimento de arquitetura de dados e dashboard em tempo real conectando canais de tráfego e CRM, gerando aumento de 25% na taxa de conversão em 3 meses.</p>
-                    </div>
-
-                    <!-- Case 2 -->
-                    <div class="glass-card p-8 rounded-2xl border border-white/10 reveal group hover:border-indigo-400/40 transition-colors" style="transition-delay: 80ms;">
-                        <div class="flex items-center justify-between mb-6">
-                            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                            </div>
-                            <span class="text-[11px] font-mono font-semibold tracking-wider text-indigo-400 uppercase bg-indigo-500/10 border border-indigo-500/20 px-2.5 py-1 rounded-md">Serviços Financeiros</span>
+                        <div class="md:col-span-4">
+                            <p class="text-sm font-medium text-slate-500 mb-1">Problema</p>
+                            <p class="text-slate-300 leading-relaxed">Os dados dos canais de tráfego e do CRM ficam separados, e ninguém vê o funil inteiro.</p>
                         </div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">Visibilidade Financeira & Conciliação</h3>
-                        <p class="text-slate-400 leading-relaxed text-sm">Estruturação de pipeline financeiro unificado em painel executivo com DRE automatizada, reduzindo o ciclo de fechamento contábil mensal de 10 para apenas 2 dias úteis.</p>
-                    </div>
-
-                    <!-- Case 3 -->
-                    <div class="glass-card p-8 rounded-2xl border border-white/10 reveal group hover:border-white/30 transition-colors">
-                        <div class="flex items-center justify-between mb-6">
-                            <div class="w-12 h-12 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-white">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
-                            </div>
-                            <span class="text-[11px] font-mono font-semibold tracking-wider text-slate-300 uppercase bg-white/10 border border-white/15 px-2.5 py-1 rounded-md">Indústria & Logística</span>
+                        <div class="md:col-span-4">
+                            <p class="text-sm font-medium text-cyan-400 mb-1">Solução</p>
+                            <p class="text-slate-300 leading-relaxed">Arquitetura de dados e um painel em tempo real que liga os canais ao CRM.</p>
                         </div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">Eficiência Operacional & Cadeia de Valor</h3>
-                        <p class="text-slate-400 leading-relaxed text-sm">Integração de dados de ERP legado e rastreabilidade logística em tempo real, proporcionando ganho de 30% em eficiência operacional e diminuição substancial de ociosidade.</p>
                     </div>
-
-                    <!-- Case 4 -->
-                    <div class="glass-card p-8 rounded-2xl border border-white/10 reveal group hover:border-emerald-400/40 transition-colors" style="transition-delay: 80ms;">
-                        <div class="flex items-center justify-between mb-6">
-                            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                            </div>
-                            <span class="text-[11px] font-mono font-semibold tracking-wider text-emerald-400 uppercase bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">Serviços B2B</span>
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 py-8 border-t border-white/10">
+                        <div class="md:col-span-4">
+                            <h3 class="text-lg font-heading font-bold text-white">Visibilidade financeira e conciliação</h3>
+                            <p class="text-sm text-slate-500 mt-1">Serviços financeiros</p>
                         </div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">Automação Inteligente de Rotinas</h3>
-                        <p class="text-slate-400 leading-relaxed text-sm">Implantação de rotinas automatizadas com regras de negócio customizadas, reduzindo 50% do tempo de processamento documental e eliminando retrabalhos manuais.</p>
+                        <div class="md:col-span-4">
+                            <p class="text-sm font-medium text-slate-500 mb-1">Problema</p>
+                            <p class="text-slate-300 leading-relaxed">O fechamento contábil é lento e depende de conciliação manual.</p>
+                        </div>
+                        <div class="md:col-span-4">
+                            <p class="text-sm font-medium text-cyan-400 mb-1">Solução</p>
+                            <p class="text-slate-300 leading-relaxed">Pipeline financeiro unificado, com painel executivo e DRE automatizada.</p>
+                        </div>
                     </div>
-
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 py-8 border-t border-white/10">
+                        <div class="md:col-span-4">
+                            <h3 class="text-lg font-heading font-bold text-white">Eficiência operacional</h3>
+                            <p class="text-sm text-slate-500 mt-1">Indústria e logística</p>
+                        </div>
+                        <div class="md:col-span-4">
+                            <p class="text-sm font-medium text-slate-500 mb-1">Problema</p>
+                            <p class="text-slate-300 leading-relaxed">Os dados do ERP legado e da logística não conversam entre si.</p>
+                        </div>
+                        <div class="md:col-span-4">
+                            <p class="text-sm font-medium text-cyan-400 mb-1">Solução</p>
+                            <p class="text-slate-300 leading-relaxed">Integração desses dados, com rastreabilidade logística em tempo real.</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 py-8 border-t border-white/10">
+                        <div class="md:col-span-4">
+                            <h3 class="text-lg font-heading font-bold text-white">Automação de rotinas</h3>
+                            <p class="text-sm text-slate-500 mt-1">Serviços B2B</p>
+                        </div>
+                        <div class="md:col-span-4">
+                            <p class="text-sm font-medium text-slate-500 mb-1">Problema</p>
+                            <p class="text-slate-300 leading-relaxed">O processamento de documentos depende de trabalho manual e gera retrabalho.</p>
+                        </div>
+                        <div class="md:col-span-4">
+                            <p class="text-sm font-medium text-cyan-400 mb-1">Solução</p>
+                            <p class="text-slate-300 leading-relaxed">Rotinas automatizadas com as regras de negócio da empresa.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Process / How it Works (Keep as requested as it adds value) -->
-        <section id="processo" class="py-24 bg-dark-800/20 relative border-y border-white/5">
+        <!-- Como trabalhamos -->
+        <section id="processo" class="py-24 relative bg-dark-800/20 border-y border-white/5">
             <div class="max-w-7xl mx-auto px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                    <h2 class="text-3xl md:text-5xl font-heading font-bold mb-4">Metodologia <span class="text-white">Claryum</span>.</h2>
-                    <p class="text-gray-400">Processo ágil, transparente e orientado a entregas de alto valor desde o dia zero.</p>
+                <div class="max-w-2xl mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold tracking-tight text-white mb-4">Como trabalhamos</h2>
+                    <p class="text-slate-400 leading-relaxed">Quatro etapas, com entregas validadas com a sua equipe em cada uma.</p>
                 </div>
 
-                <div class="relative">
-                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-y-1/2"></div>
-                    
-                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
-                        <div class="glass-card p-6 rounded-2xl border border-white/5 relative group reveal">
-                            <div class="w-10 h-10 rounded-full bg-dark-900 border border-neon-blue flex items-center justify-center text-neon-blue font-bold mb-4 md:absolute md:-top-5 md:left-1/2 md:-translate-x-1/2">1</div>
-                            <h3 class="text-lg font-bold mb-2 mt-4 md:text-center md:mt-8">Discovery</h3>
-                            <p class="text-sm text-gray-400 md:text-center">Mapeamento profundo do modelo de negócio e identificação de gargalos de dados.</p>
-                        </div>
-                        
-                        <div class="glass-card p-6 rounded-2xl border border-white/5 relative group reveal" style="transition-delay: 100ms;">
-                            <div class="w-10 h-10 rounded-full bg-dark-900 border border-white/20 flex items-center justify-center text-white font-bold mb-4 md:absolute md:-top-5 md:left-1/2 md:-translate-x-1/2 group-hover:border-neon-blue group-hover:text-neon-blue transition-colors">2</div>
-                            <h3 class="text-lg font-bold mb-2 mt-4 md:text-center md:mt-8">Arquitetura</h3>
-                            <p class="text-sm text-gray-400 md:text-center">Desenho técnico da solução em BI, estruturação de dados e definição tecnológica.</p>
-                        </div>
-
-                        <div class="glass-card p-6 rounded-2xl border border-white/5 relative group reveal" style="transition-delay: 200ms;">
-                            <div class="w-10 h-10 rounded-full bg-dark-900 border border-white/20 flex items-center justify-center text-white font-bold mb-4 md:absolute md:-top-5 md:left-1/2 md:-translate-x-1/2 group-hover:border-neon-purple group-hover:text-neon-purple transition-colors">3</div>
-                            <h3 class="text-lg font-bold mb-2 mt-4 md:text-center md:mt-8">Implementação</h3>
-                            <p class="text-sm text-gray-400 md:text-center">Desenvolvimento ágil com validações constantes de painéis e automatizações.</p>
-                        </div>
-
-                        <div class="glass-card p-6 rounded-2xl border border-white/5 relative group reveal" style="transition-delay: 300ms;">
-                            <div class="w-10 h-10 rounded-full bg-dark-900 border border-white/20 flex items-center justify-center text-white font-bold mb-4 md:absolute md:-top-5 md:left-1/2 md:-translate-x-1/2 group-hover:border-green-400 group-hover:text-green-400 transition-colors">4</div>
-                            <h3 class="text-lg font-bold mb-2 mt-4 md:text-center md:mt-8">Crescimento</h3>
-                            <p class="text-sm text-gray-400 md:text-center">Entrega final, monitoramento contínuo de resultados e treinamento operacional.</p>
-                        </div>
-                    </div>
-                </div>
+                <ol class="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-8">
+                    <li class="border-t border-white/10 pt-5">
+                        <span class="block font-heading font-bold text-cyan-400 mb-3" aria-hidden="true">1</span>
+                        <h3 class="text-lg font-heading font-bold text-white mb-2">Discovery</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Entendemos o modelo de negócio e onde os dados travam a operação.</p>
+                    </li>
+                    <li class="border-t border-white/10 pt-5">
+                        <span class="block font-heading font-bold text-cyan-400 mb-3" aria-hidden="true">2</span>
+                        <h3 class="text-lg font-heading font-bold text-white mb-2">Arquitetura</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Desenhamos a solução: fontes de dados, modelo e ferramentas.</p>
+                    </li>
+                    <li class="border-t border-white/10 pt-5">
+                        <span class="block font-heading font-bold text-cyan-400 mb-3" aria-hidden="true">3</span>
+                        <h3 class="text-lg font-heading font-bold text-white mb-2">Implementação</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Construímos em ciclos curtos, validando painéis e automações com vocês.</p>
+                    </li>
+                    <li class="border-t border-white/10 pt-5">
+                        <span class="block font-heading font-bold text-cyan-400 mb-3" aria-hidden="true">4</span>
+                        <h3 class="text-lg font-heading font-bold text-white mb-2">Crescimento</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Entregamos, treinamos a equipe e acompanhamos os resultados.</p>
+                    </li>
+                </ol>
             </div>
         </section>
 
@@ -705,15 +599,11 @@
         <!-- Contact Form (Netlify Ready) -->
         <section id="contato" class="py-24 relative">
             <div class="max-w-4xl mx-auto px-6 lg:px-8">
-                <div class="glass-card rounded-2xl p-8 md:p-12 border border-white/10 relative overflow-hidden reveal shadow-2xl">
-                    <div class="absolute top-0 right-0 w-64 h-64 bg-cyan-500/10 rounded-bl-full blur-3xl pointer-events-none"></div>
+                <div class="glass-card rounded-2xl p-8 md:p-12 border border-white/10 relative overflow-hidden shadow-2xl">
                     
-                    <div class="text-center mb-10 relative z-10">
-                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 mb-3">
-                            <span class="text-xs font-semibold text-slate-300 uppercase tracking-wider">Atendimento Consultivo</span>
-                        </div>
-                        <h2 class="text-3xl md:text-4xl font-heading font-bold mb-3 text-white">Inicie seu diagnóstico com a <span class="text-gradient">Claryum</span></h2>
-                        <p class="text-slate-400 text-sm md:text-base max-w-xl mx-auto">Receba uma avaliação preliminar de arquitetura de dados e viabilidade estratégica sem compromisso.</p>
+                    <div class="mb-10 relative z-10">
+                        <h2 class="text-3xl md:text-4xl font-heading font-bold tracking-tight text-white mb-4">Peça um diagnóstico</h2>
+                        <p class="text-slate-400 leading-relaxed max-w-xl">Conte o seu cenário. Fazemos uma avaliação preliminar dos seus dados e processos, sem compromisso.</p>
                     </div>
 
                     <!-- Netlify Form -->
@@ -753,7 +643,7 @@
                                     Plano ou Interesse Principal
                                 </label>
                                 <select id="plan-select" name="plano" class="w-full bg-dark-900/80 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-colors text-sm">
-                                    <option value="Diagnostico Geral">Diagnóstico Executivo Geral</option>
+                                    <option value="Diagnostico Geral">Diagnóstico geral</option>
                                     <option value="Fechamento Express">Fechamento Express (DRE e fechamento mensal)</option>
                                     <option value="Benchmark de Unidades">Benchmark de Unidades (ranking e metas)</option>
                                     <option value="Premium">Plano Premium (BI em tempo real & Automação)</option>
@@ -773,7 +663,7 @@
                         </div>
 
                         <button type="submit" id="submit-btn" class="w-full bg-white text-dark-900 font-bold py-4 rounded-xl hover:bg-slate-200 transition-colors flex justify-center items-center gap-2 group shadow-lg">
-                            <span class="btn-text">Solicitar Contato Especializado</span>
+                            <span class="btn-text">Pedir diagnóstico</span>
                             <svg class="w-5 h-5 btn-text group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                             <div class="spinner"></div>
                         </button>
@@ -782,12 +672,12 @@
                         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 text-xs text-slate-400 pt-2 text-center">
                             <span class="flex items-center gap-1.5 text-slate-300">
                                 <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
-                                Sigilo profissional & Acordo de Confidencialidade (NDA)
+                                Sigilo profissional e NDA quando solicitado
                             </span>
                             <span class="hidden sm:inline text-slate-600">•</span>
                             <span class="flex items-center gap-1.5 text-slate-300">
                                 <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                                Retorno consultivo em até 24h úteis
+                                Resposta em até 24h úteis
                             </span>
                         </div>
 
@@ -795,9 +685,9 @@
                         <div id="form-success" role="status" aria-live="polite" class="hidden p-5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-center text-sm">
                             <div class="flex items-center justify-center gap-2 font-semibold text-emerald-400 mb-1">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                                Mensagem enviada com sucesso!
+                                Mensagem enviada.
                             </div>
-                            <p class="text-xs text-slate-300">Nossa equipe executiva entrará em contato em até 24h úteis para dar andamento ao seu diagnóstico.</p>
+                            <p class="text-xs text-slate-300">Respondemos em até 24h úteis para combinar o diagnóstico.</p>
                             <button type="button" id="btn-reset-form" class="mt-3 text-xs underline text-emerald-400 hover:text-white transition-colors">Enviar outra mensagem</button>
                         </div>
 
@@ -826,23 +716,17 @@
                         <img src="assets/img/logo-claryum-64.png" alt="Claryum Logo" width="32" height="32" class="w-8 h-8">
                         <span class="font-heading font-bold text-xl tracking-tight text-white">Claryum</span>
                     </a>
-                    <p class="text-slate-400 text-sm max-w-sm mb-6 leading-relaxed">Conduzimos empresas ao próximo nível através de consultoria estratégica, Business Intelligence avançado e engenharia de dados orientada a decisões executivas.</p>
-                    <div class="flex items-center gap-4 text-slate-400 text-xs">
-                        <span class="flex items-center gap-1.5 text-emerald-400">
-                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                            Conformidade LGPD & Governança Ativa
-                        </span>
-                    </div>
+                    <p class="text-slate-400 text-sm max-w-sm leading-relaxed">Consultoria de BI e automação no ecossistema Microsoft para empresas médias. Atendimento remoto, a partir de São Paulo.</p>
                 </div>
                 <div>
                     <h4 class="font-bold text-white mb-4 text-sm uppercase tracking-wider">Navegação</h4>
                     <ul class="space-y-2.5 text-sm text-slate-400">
-                        <li><a href="#servicos" class="hover:text-cyan-400 transition-colors">Serviços Especializados</a></li>
-                        <li><a href="#solucoes" class="hover:text-cyan-400 transition-colors">Soluções Prontas e por Setor</a></li>
+                        <li><a href="#servicos" class="hover:text-cyan-400 transition-colors">Serviços</a></li>
+                        <li><a href="#solucoes" class="hover:text-cyan-400 transition-colors">Soluções</a></li>
                         <li><a href="#tecnologia" class="hover:text-cyan-400 transition-colors">Tecnologia</a></li>
-                        <li><a href="#pacotes" class="hover:text-cyan-400 transition-colors">Planos & Modelos de Atuação</a></li>
-                        <li><a href="#portfolio" class="hover:text-cyan-400 transition-colors">Casos de Sucesso</a></li>
-                        <li><a href="#processo" class="hover:text-cyan-400 transition-colors">Metodologia em 4 Fases</a></li>
+                        <li><a href="#pacotes" class="hover:text-cyan-400 transition-colors">Planos</a></li>
+                        <li><a href="#exemplos" class="hover:text-cyan-400 transition-colors">Exemplos de aplicação</a></li>
+                        <li><a href="#processo" class="hover:text-cyan-400 transition-colors">Como trabalhamos</a></li>
                     </ul>
                 </div>
                 <div>
@@ -934,22 +818,6 @@
                 }
             });
         }
-
-        // 3. Scroll Reveal Animation
-        const revealElements = document.querySelectorAll('.reveal');
-        const revealObserver = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, {
-            root: null,
-            threshold: 0.08,
-            rootMargin: "0px 0px -40px 0px"
-        });
-        revealElements.forEach(el => revealObserver.observe(el));
 
         // 4. Plan Selection Connects to Form with Smooth Auto-focus
         document.querySelectorAll('.btn-select-plan').forEach(btn => {
