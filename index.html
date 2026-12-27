@@ -16,9 +16,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Marca a página como "com JS" antes de pintar (usado pelo efeito .reveal) -->
-    <script>document.documentElement.classList.add('js');</script>
-
     <!-- CSS compilado (Tailwind CLI: npm run build) -->
     <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -821,22 +818,6 @@
                 }
             });
         }
-
-        // 3. Scroll Reveal Animation
-        const revealElements = document.querySelectorAll('.reveal');
-        const revealObserver = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, {
-            root: null,
-            threshold: 0.08,
-            rootMargin: "0px 0px -40px 0px"
-        });
-        revealElements.forEach(el => revealObserver.observe(el));
 
         // 4. Plan Selection Connects to Form with Smooth Auto-focus
         document.querySelectorAll('.btn-select-plan').forEach(btn => {
