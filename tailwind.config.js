@@ -8,12 +8,20 @@ module.exports = {
                 sans: ['Inter', 'sans-serif'],
                 heading: ['Plus Jakarta Sans', 'sans-serif'],
             },
+            // Cores ligadas a variáveis CSS (src/tailwind.css): o mesmo HTML vira tema claro
+            // quando o aparelho está em modo claro (prefers-color-scheme: light).
             colors: {
+                white: 'rgb(var(--c-white) / <alpha-value>)',
                 dark: {
-                    900: '#0B0F19', // Deep dark
-                    800: '#111827', // Card dark
-                    700: '#1F2937', // Border/Hover dark
+                    900: 'rgb(var(--c-dark-900) / <alpha-value>)', // fundo da página
+                    800: 'rgb(var(--c-dark-800) / <alpha-value>)', // superfícies
+                    700: 'rgb(var(--c-dark-700) / <alpha-value>)', // bordas / hover
                 },
+                slate: { 200: 'rgb(var(--c-slate-200) / <alpha-value>)', 300: 'rgb(var(--c-slate-300) / <alpha-value>)', 400: 'rgb(var(--c-slate-400) / <alpha-value>)', 500: 'rgb(var(--c-slate-500) / <alpha-value>)', 600: 'rgb(var(--c-slate-600) / <alpha-value>)', 900: 'rgb(var(--c-slate-900) / <alpha-value>)' },
+                gray: { 300: 'rgb(var(--c-gray-300) / <alpha-value>)', 400: 'rgb(var(--c-gray-400) / <alpha-value>)' },
+                cyan: { 400: 'rgb(var(--c-cyan-400) / <alpha-value>)', 500: 'rgb(var(--c-cyan-500) / <alpha-value>)' },
+                emerald: { 300: 'rgb(var(--c-emerald-300) / <alpha-value>)', 400: 'rgb(var(--c-emerald-400) / <alpha-value>)', 500: 'rgb(var(--c-emerald-500) / <alpha-value>)' },
+                rose: { 300: 'rgb(var(--c-rose-300) / <alpha-value>)', 400: 'rgb(var(--c-rose-400) / <alpha-value>)', 500: 'rgb(var(--c-rose-500) / <alpha-value>)' },
                 neon: {
                     blue: '#38BDF8', // Cyan
                     purple: '#818CF8', // Indigo

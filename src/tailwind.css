@@ -2,22 +2,79 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ---------- Temas: escuro (padrão) e claro (segue o tema do aparelho) ---------- */
+:root {
+    color-scheme: dark light;
+    --fg: 249 250 251;
+    --c-white: 255 255 255;
+    --c-dark-900: 11 15 25;
+    --c-dark-800: 17 24 39;
+    --c-dark-700: 31 41 55;
+    --c-slate-200: 226 232 240;
+    --c-slate-300: 203 213 225;
+    --c-slate-400: 148 163 184;
+    --c-slate-500: 100 116 139;
+    --c-slate-600: 71 85 105;
+    --c-slate-900: 15 23 42;
+    --c-gray-300: 209 213 219;
+    --c-gray-400: 156 163 175;
+    --c-cyan-400: 34 211 238;
+    --c-cyan-500: 6 182 212;
+    --c-emerald-300: 110 231 183;
+    --c-emerald-400: 52 211 153;
+    --c-emerald-500: 16 185 129;
+    --c-rose-300: 253 164 175;
+    --c-rose-400: 251 113 133;
+    --c-rose-500: 244 63 94;
+    --accent: 56 189 248;
+    --accent-2: 129 140 248;
+}
+@media (prefers-color-scheme: light) {
+    :root {
+        /* Neutros invertidos: o que era claro sobre escuro vira escuro sobre claro */
+        --fg: 15 23 42;
+        --c-white: 15 23 42;
+        --c-dark-900: 248 250 252;
+        --c-dark-800: 255 255 255;
+        --c-dark-700: 226 232 240;
+        --c-slate-200: 30 41 59;
+        --c-slate-300: 51 65 85;
+        --c-slate-400: 71 85 105;
+        --c-slate-500: 85 99 122;
+        --c-slate-600: 148 163 184;
+        --c-slate-900: 241 245 249;
+        --c-gray-300: 55 65 81;
+        --c-gray-400: 75 85 99;
+        /* Acentos em tons mais fortes para manter contraste sobre fundo claro */
+        --c-cyan-400: 14 116 144;
+        --c-cyan-500: 8 145 178;
+        --c-emerald-300: 4 120 87;
+        --c-emerald-400: 4 120 87;
+        --c-emerald-500: 5 150 105;
+        --c-rose-300: 190 18 60;
+        --c-rose-400: 190 18 60;
+        --c-rose-500: 225 29 72;
+        --accent: 3 105 161;
+        --accent-2: 79 70 229;
+    }
+}
+
 /* Estilos próprios do site (antes ficavam inline no <head> de index.html e index-en.html) */
 
 body {
-    background-color: #0B0F19;
-    color: #F9FAFB;
+    background-color: rgb(var(--c-dark-900));
+    color: rgb(var(--fg));
     overflow-x: hidden;
-    caret-color: #38BDF8;
+    caret-color: rgb(var(--accent));
 }
 
 ::selection {
-    background-color: rgba(56, 189, 248, 0.25);
-    color: #FFFFFF;
+    background-color: rgb(var(--accent) / 0.25);
+    color: rgb(var(--fg));
 }
 
 :focus-visible {
-    outline: 2px solid #38BDF8;
+    outline: 2px solid rgb(var(--accent));
     outline-offset: 2px;
 }
 
@@ -97,7 +154,7 @@ body {
     width: 8px;
 }
 ::-webkit-scrollbar-track {
-    background: #0B0F19;
+    background: rgb(var(--c-dark-900));
 }
 ::-webkit-scrollbar-thumb {
     background: #1E293B;
@@ -152,14 +209,14 @@ body {
     font-weight: 700;
     font-size: 1.5rem;
     line-height: 1.3;
-    color: #F9FAFB;
+    color: rgb(var(--fg));
     margin-top: 2.5rem;
     margin-bottom: 0.75rem;
     scroll-margin-top: 6rem;
 }
 .legal p,
 .legal li {
-    color: #94A3B8;
+    color: rgb(var(--c-slate-400));
     line-height: 1.7;
     font-size: 1rem;
 }
@@ -171,10 +228,30 @@ body {
     margin-bottom: 0.75rem;
 }
 .legal li + li { margin-top: 0.4rem; }
-.legal strong { color: #F9FAFB; font-weight: 600; }
+.legal strong { color: rgb(var(--fg)); font-weight: 600; }
 .legal a {
-    color: #38BDF8;
+    color: rgb(var(--accent));
     text-decoration: underline;
     text-underline-offset: 3px;
 }
-.legal a:hover { color: #818CF8; }
+.legal a:hover { color: rgb(var(--accent-2)); }
+
+/* ---------- Tema claro: superfícies, sombras e barra de rolagem ---------- */
+@media (prefers-color-scheme: light) {
+    .glass {
+        background: rgba(248, 250, 252, 0.85);
+        border-bottom-color: rgba(15, 23, 42, 0.08);
+    }
+    .glass-card {
+        background: #FFFFFF;
+        border-color: rgba(15, 23, 42, 0.08);
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px -16px rgba(15, 23, 42, 0.14);
+    }
+    #cookie-banner .glass-card { background: #FFFFFF; }
+    ::-webkit-scrollbar-thumb { background: #CBD5E1; }
+    ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+    .glow-a, .glow-b, .glow-c, .glow-footer { opacity: 0.6; }
+}
+@media (prefers-color-scheme: light) and (min-width: 768px) {
+    .glass-card { background: rgba(255, 255, 255, 0.85); }
+}
