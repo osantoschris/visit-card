@@ -221,3 +221,21 @@ body {
 @media (prefers-color-scheme: light) and (min-width: 768px) {
     .glass-card { background: rgba(255, 255, 255, 0.85); }
 }
+
+/* ---------- Sub-marca Agentes de IA (agentes-ia.html, ai-agents.html): painel de rotas ---------- */
+.route-row:not(.is-active) .route-dest { background: #0B0F19; color: #94A3B8; }
+.route-row.is-active .route-q { color: #F9FAFB; background: #1F2937; }
+.route-row.is-active .route-sub { opacity: 0.85; }
+.route-q:focus-visible { outline-offset: -2px; }
+.route-link { position: relative; min-height: 1.75rem; }
+.route-rail { position: absolute; left: 0.5rem; right: 0.5rem; top: 50%; border-top: 1px dashed #334155; }
+.route-arrow { position: relative; clip-path: inset(0 100% 0 0); transition: clip-path 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+.route-row.is-active .route-arrow { clip-path: inset(0 0 0 0); }
+.route-row.is-active .route-rail { border-top-color: transparent; }
+.route-dest { transition: background-color 0.3s ease, color 0.3s ease; }
+@media (max-width: 639px) {
+    .route-row:not(.is-active) .route-link,
+    .route-row:not(.is-active) .route-dest { display: none; }
+    .route-rail { display: none; }
+    .route-arrow { transform: rotate(90deg); }
+}

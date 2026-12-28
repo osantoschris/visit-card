@@ -40,6 +40,17 @@ Informações importantes:
 - Copilot Studio: agentes que respondem perguntas e executam tarefas no Teams.
 - SharePoint e Microsoft 365: ambiente de colaboração, documentos, usuários e acessos da empresa.
 
+## Agentes de IA
+
+Página: [Agentes de IA](https://claryum.com.br/agentes-ia) (em inglês: https://claryum.com.br/ai-agents). Agentes construídos no Microsoft Copilot Studio, rodando no Teams, no SharePoint, no site da empresa e ligados ao ERP, CRM e ITSM via Power Automate e conectores.
+
+- Atendimento interno: responde dúvidas da equipe sobre políticas, RH, TI e processos a partir dos documentos da empresa.
+- Consulta a dados: responde perguntas de gestão buscando no ERP, CRM ou Power BI.
+- Agente que executa ações: abre chamados, registra pedidos e dispara aprovações, com aprovação de uma pessoa antes de agir.
+- Atendimento ao cliente: atende clientes no site ou em outros canais e encaminha o que precisa de uma pessoa.
+- Formato: começa com um agente piloto num processo, depois amplia e faz a manutenção. Valor definido após o diagnóstico. Licenças do Copilot Studio contratadas pelo cliente direto com a Microsoft.
+- Caso real (cliente não identificado, distribuidora de energia): chamados abertos no ITSM sem filtro, muitos eram só dúvidas e ocupavam o analista de N1, e havia duplicados. O agente responde dúvidas pela base de conhecimento, faz a triagem para abrir o chamado correto e evita duplicidade. Sem resultados numéricos publicados.
+
 ## Planos
 
 Os valores são definidos depois do diagnóstico.

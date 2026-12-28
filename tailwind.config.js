@@ -1,12 +1,13 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-    content: ['./index.html', './index-en.html', './termos.html', './privacidade.html', './terms.html', './privacy.html'],
+    content: ['./index.html', './index-en.html', './termos.html', './privacidade.html', './terms.html', './privacy.html', './agentes-ia.html', './ai-agents.html'],
     darkMode: 'class',
     theme: {
         extend: {
             fontFamily: {
                 sans: ['Inter', 'sans-serif'],
                 heading: ['Plus Jakarta Sans', 'sans-serif'],
+                sign: ['Overpass', 'Inter', 'sans-serif'], // sub-marca Agentes de IA (fonte de placa de rodovia)
             },
             // Cores ligadas a variáveis CSS (src/tailwind.css): o mesmo HTML vira tema claro
             // quando o aparelho está em modo claro (prefers-color-scheme: light).
@@ -21,6 +22,8 @@ module.exports = {
                 gray: { 300: 'rgb(var(--c-gray-300) / <alpha-value>)', 400: 'rgb(var(--c-gray-400) / <alpha-value>)' },
                 cyan: { 400: 'rgb(var(--c-cyan-400) / <alpha-value>)', 500: 'rgb(var(--c-cyan-500) / <alpha-value>)' },
                 emerald: { 300: 'rgb(var(--c-emerald-300) / <alpha-value>)', 400: 'rgb(var(--c-emerald-400) / <alpha-value>)', 500: 'rgb(var(--c-emerald-500) / <alpha-value>)' },
+                // Placas da sub-marca Agentes de IA: cores fixas, iguais nos dois temas (placa é objeto, não fundo)
+                sign: { ink: '#0B0F19', panel: '#111827', line: '#1F2937', text: '#F9FAFB', mute: '#94A3B8', cyan: '#38BDF8', indigo: '#818CF8', amber: '#FBBF24' },
                 rose: { 300: 'rgb(var(--c-rose-300) / <alpha-value>)', 400: 'rgb(var(--c-rose-400) / <alpha-value>)', 500: 'rgb(var(--c-rose-500) / <alpha-value>)' },
                 neon: {
                     blue: '#38BDF8', // Cyan
