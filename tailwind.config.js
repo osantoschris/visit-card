@@ -8,6 +8,7 @@ module.exports = {
                 sans: ['Inter', 'sans-serif'],
                 heading: ['Plus Jakarta Sans', 'sans-serif'],
                 sign: ['Overpass', 'Inter', 'sans-serif'], // sub-marca Agentes de IA (fonte de placa de rodovia)
+                mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'], // console da sub-marca Agentes de IA
             },
             // Cores ligadas a variáveis CSS (src/tailwind.css): o mesmo HTML vira tema claro
             // quando o aparelho está em modo claro (prefers-color-scheme: light).
