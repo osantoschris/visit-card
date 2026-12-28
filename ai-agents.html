@@ -40,7 +40,7 @@
                 <div class="flex items-center bg-white/5 border border-white/10 rounded-full p-0.5">
                     <a href="/agentes-ia" hreflang="pt-BR" class="px-2.5 py-1 text-xs font-bold rounded-full text-slate-400 hover:text-white transition-colors">PT</a><span class="px-2.5 py-1 text-xs font-bold rounded-full bg-white/10 text-white" aria-current="true">EN</span>
                 </div>
-                <a href="#diagnostico" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-md bg-white text-dark-900 hover:bg-slate-200 transition-colors">Request an assessment</a>
+                <a href="#diagnostico" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-md bg-white text-dark-900 hover:bg-slate-200 neon-cta transition-[background-color,box-shadow]">Request an assessment</a>
             </div>
         </div>
     </header>
@@ -50,10 +50,10 @@
         <section class="tech-grid pt-8 pb-20 sm:pt-14 lg:pt-20 lg:pb-28">
             <div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-12 gap-8 sm:gap-12 items-center">
                 <div class="lg:col-span-5 min-w-0">
-                    <h1 class="font-sign font-black text-[2.6rem] sm:text-5xl xl:text-[3.6rem] leading-[1.02] tracking-[-0.02em] text-white">AI agents that take every request to the right place.</h1>
+                    <h1 class="font-sign font-black text-[2.6rem] sm:text-5xl xl:text-[3.6rem] leading-[1.02] tracking-[-0.02em] text-white">AI agents that take every request to the <span class="neon-text">right place</span>.</h1>
                     <p class="mt-5 sm:mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-lg">We build agents on Copilot Studio that answer questions, look up data and take actions in Teams, SharePoint and the systems your company already uses.</p>
                     <div class="mt-7 sm:mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 sm:gap-3">
-                        <a href="#diagnostico" class="inline-flex justify-center items-center gap-3 px-6 py-3.5 text-sm font-semibold rounded-md bg-white text-dark-900 hover:bg-slate-200 transition-colors">
+                        <a href="#diagnostico" class="inline-flex justify-center items-center gap-3 px-6 py-3.5 text-sm font-semibold rounded-md bg-white text-dark-900 hover:bg-slate-200 neon-cta transition-[background-color,box-shadow]">
                             Request an assessment
                             <svg class="w-6 h-3" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         </a>
@@ -63,7 +63,7 @@
                 </div>
 
                 <div class="lg:col-span-7 min-w-0">
-                    <div class="route-board rounded-md bg-sign-panel text-sign-text p-3 sm:p-4" data-route-board>
+                    <div class="route-board neon-board rounded-md bg-sign-panel text-sign-text p-3 sm:p-4" data-route-board>
                         <div class="grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-end px-1 pb-3 mb-1 border-b border-sign-line">
                             <p class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute px-3">Question</p>
                             <span class="hidden sm:block"></span>
@@ -299,22 +299,22 @@
                     <figure class="rounded-md bg-sign-ink border border-sign-line text-sign-text p-5 sm:p-6 lg:ml-16 -mt-2 lg:-mt-6 relative">
                         <figcaption class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-cyan mb-4">With the agent</figcaption>
                         <div class="flow-grid grid gap-y-2" role="img" aria-label="With the agent: the request goes through the triage agent. A question gets an answer from the knowledge base, a new problem becomes the right triaged ticket, and an already reported problem is linked to the open ticket.">
-                            <div class="flow-node rounded-md border-2 border-sign-cyan bg-sign-panel px-3 py-3" style="grid-column:1;grid-row:1 / span 3;align-self:center">
+                            <div class="flow-node neon-glow rounded-md border-2 border-sign-cyan bg-sign-panel px-3 py-3" data-glow="cyan" style="grid-column:1;grid-row:1 / span 3;align-self:center">
                                 <span class="block font-mono text-[11px] text-sign-mute leading-snug">user request</span>
                                 <span class="flex items-center gap-2 mt-1.5 font-sign font-bold text-[0.95rem] leading-tight text-sign-text"><svg class="w-4 h-4 shrink-0 text-sign-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Triage agent</span>
                             </div>
-                            <span class="flow-branch is-first" style="grid-column:2;grid-row:1" aria-hidden="true"><svg class="w-7 h-3.5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
-                            <p class="rounded-md px-3 py-2.5 bg-sign-cyan text-sign-ink" style="grid-column:3;grid-row:1">
+                            <span class="flow-branch is-first" style="grid-column:2;grid-row:1" aria-hidden="true"><svg class="neon-arrow w-7 h-3.5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
+                            <p class="neon-glow rounded-md px-3 py-2.5 bg-sign-cyan text-sign-ink" data-glow="cyan" style="grid-column:3;grid-row:1">
                                 <span class="block font-mono text-[11px] leading-snug opacity-75">if it’s a question</span>
                                 <span class="flex items-center gap-2 mt-0.5 font-sign font-bold text-[0.95rem] leading-tight"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5v-15Z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M8 7h8M8 11h6"/></svg>Knowledge base answer</span>
                             </p>
-                            <span class="flow-branch" style="grid-column:2;grid-row:2" aria-hidden="true"><svg class="w-7 h-3.5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
-                            <p class="rounded-md px-3 py-2.5 bg-sign-cyan text-sign-ink" style="grid-column:3;grid-row:2">
+                            <span class="flow-branch" style="grid-column:2;grid-row:2" aria-hidden="true"><svg class="neon-arrow w-7 h-3.5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
+                            <p class="neon-glow rounded-md px-3 py-2.5 bg-sign-cyan text-sign-ink" data-glow="cyan" style="grid-column:3;grid-row:2">
                                 <span class="block font-mono text-[11px] leading-snug opacity-75">if it’s a new problem</span>
                                 <span class="flex items-center gap-2 mt-0.5 font-sign font-bold text-[0.95rem] leading-tight"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-3a2 2 0 0 0 0-4V7Z"/><path d="M9 9h6M9 15h6"/></svg>Right ticket, triaged</span>
                             </p>
-                            <span class="flow-branch is-last" style="grid-column:2;grid-row:3" aria-hidden="true"><svg class="w-7 h-3.5 shrink-0 text-sign-amber" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
-                            <p class="rounded-md px-3 py-2.5 bg-sign-amber text-sign-ink" style="grid-column:3;grid-row:3">
+                            <span class="flow-branch is-last" style="grid-column:2;grid-row:3" aria-hidden="true"><svg class="neon-arrow w-7 h-3.5 shrink-0 text-sign-amber" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
+                            <p class="neon-glow rounded-md px-3 py-2.5 bg-sign-amber text-sign-ink" data-glow="amber" style="grid-column:3;grid-row:3">
                                 <span class="block font-mono text-[11px] leading-snug opacity-75">if already reported</span>
                                 <span class="flex items-center gap-2 mt-0.5 font-sign font-bold text-[0.95rem] leading-tight"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7 4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 0 12"/></svg>Linked to open ticket</span>
                             </p>
@@ -334,7 +334,7 @@
                 <ol class="grid grid-cols-1 md:grid-cols-4 gap-5 md:gap-6" role="list">
                     <li>
                         <div class="flex items-center gap-3 mb-4">
-                            <h3 class="inline-block rounded-md px-4 py-2 font-sign font-extrabold text-lg leading-tight bg-sign-panel text-sign-text">Assessment</h3>
+                            <h3 class="inline-block rounded-md px-4 py-2 font-sign font-extrabold text-lg leading-tight bg-sign-panel text-sign-text" data-glow="cyan">Assessment</h3>
                             <svg class="hidden md:block w-10 h-5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         </div>
                         <p class="text-slate-400 leading-relaxed text-[0.95rem] md:pr-6">Together we pick the process with the most repeated questions or manual work.</p>
@@ -342,7 +342,7 @@
                     </li>
                     <li>
                         <div class="flex items-center gap-3 mb-4">
-                            <h3 class="inline-block rounded-md px-4 py-2 font-sign font-extrabold text-lg leading-tight bg-sign-cyan text-sign-ink">Pilot</h3>
+                            <h3 class="inline-block rounded-md px-4 py-2 font-sign font-extrabold text-lg leading-tight bg-sign-cyan text-sign-ink neon-glow" data-glow="cyan">Pilot</h3>
                             <svg class="hidden md:block w-10 h-5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         </div>
                         <p class="text-slate-400 leading-relaxed text-[0.95rem] md:pr-6">We build the agent and put it to use in that process, with your team.</p>
@@ -350,7 +350,7 @@
                     </li>
                     <li>
                         <div class="flex items-center gap-3 mb-4">
-                            <h3 class="inline-block rounded-md px-4 py-2 font-sign font-extrabold text-lg leading-tight bg-sign-panel text-sign-text">Expansion</h3>
+                            <h3 class="inline-block rounded-md px-4 py-2 font-sign font-extrabold text-lg leading-tight bg-sign-panel text-sign-text" data-glow="cyan">Expansion</h3>
                             <svg class="hidden md:block w-10 h-5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         </div>
                         <p class="text-slate-400 leading-relaxed text-[0.95rem] md:pr-6">We take the agent to new topics, systems and channels.</p>
@@ -358,7 +358,7 @@
                     </li>
                     <li>
                         <div class="flex items-center gap-3 mb-4">
-                            <h3 class="inline-block rounded-md px-4 py-2 font-sign font-extrabold text-lg leading-tight bg-sign-panel text-sign-text">Evolution</h3>
+                            <h3 class="inline-block rounded-md px-4 py-2 font-sign font-extrabold text-lg leading-tight bg-sign-panel text-sign-text" data-glow="cyan">Evolution</h3>
                             
                         </div>
                         <p class="text-slate-400 leading-relaxed text-[0.95rem] md:pr-6">We keep its content up to date and track usage.</p>
@@ -489,7 +489,7 @@
                         <textarea id="message" name="mensagem" rows="4" required class="w-full bg-dark-900/60 border border-white/10 rounded-md px-4 py-3 text-white focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 placeholder-slate-400 resize-none text-sm leading-relaxed" placeholder="E.g.: IT gets lots of tickets that are just questions about access and passwords."></textarea>
                     </div>
 
-                    <button type="submit" id="submit-btn" class="w-full inline-flex justify-center items-center gap-3 bg-white text-dark-900 font-semibold py-3.5 rounded-md hover:bg-slate-200 transition-colors disabled:opacity-60">
+                    <button type="submit" id="submit-btn" class="w-full inline-flex justify-center items-center gap-3 bg-white text-dark-900 font-semibold py-3.5 rounded-md hover:bg-slate-200 neon-cta transition-[background-color,box-shadow] disabled:opacity-60">
                         <span class="btn-text">Request an assessment</span>
                         <svg class="w-6 h-3 btn-text" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         <span class="spinner" aria-hidden="true"></span>
