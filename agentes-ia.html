@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="force-dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="dark light">
-    <meta name="theme-color" content="#0B0F19" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0B0F19">
     <meta name="description" content="Agentes de IA no Microsoft Copilot Studio para empresas médias: respondem dúvidas, consultam dados e executam ações no Teams, no SharePoint e nos sistemas da empresa.">
     <title>Agentes de IA com Copilot Studio | Claryum</title>
     <link rel="canonical" href="https://claryum.com.br/agentes-ia">
@@ -16,7 +15,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Overpass:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Overpass:wght@600;700;800;900&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="/assets/css/site.css">
 </head>
@@ -48,9 +47,9 @@
 
     <main id="conteudo">
         <!-- Primeira tela: painel de rotas -->
-        <section class="pt-8 pb-20 sm:pt-14 lg:pt-20 lg:pb-28">
+        <section class="tech-grid pt-8 pb-20 sm:pt-14 lg:pt-20 lg:pb-28">
             <div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-12 gap-8 sm:gap-12 items-center">
-                <div class="lg:col-span-5">
+                <div class="lg:col-span-5 min-w-0">
                     <h1 class="font-sign font-black text-[2.6rem] sm:text-5xl xl:text-[3.6rem] leading-[1.02] tracking-[-0.02em] text-white">Agentes de IA que levam cada pedido ao lugar certo.</h1>
                     <p class="mt-5 sm:mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-lg">Criamos agentes no Copilot Studio que respondem dúvidas, consultam dados e executam ações no Teams, no SharePoint e nos sistemas que a sua empresa já usa.</p>
                     <div class="mt-7 sm:mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 sm:gap-3">
@@ -60,20 +59,21 @@
                         </a>
                         <a href="#caso" class="inline-flex justify-center items-center sm:px-6 py-3.5 text-sm font-semibold rounded-md sm:border border-white/15 text-white underline underline-offset-4 decoration-white/30 sm:no-underline hover:bg-white/5 transition-colors">Ver o caso real</a>
                     </div>
-                    <p class="hidden sm:block mt-6 text-sm text-slate-400">Agentes construídos no Microsoft Copilot Studio, dentro do seu Microsoft 365.</p>
+                    <p class="hidden sm:block mt-6 font-mono text-xs text-slate-400">Agentes construídos no Microsoft Copilot Studio, dentro do seu Microsoft 365.</p>
                 </div>
 
-                <div class="lg:col-span-7">
+                <div class="lg:col-span-7 min-w-0">
                     <div class="route-board rounded-md bg-sign-panel text-sign-text p-3 sm:p-4" data-route-board>
                         <div class="grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-end px-1 pb-3 mb-1 border-b border-sign-line">
-                            <p class="font-sign font-extrabold text-xs tracking-[0.1em] uppercase text-sign-mute px-3">Pergunta</p>
+                            <p class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute px-3">Pergunta</p>
                             <span class="hidden sm:block"></span>
-                            <p class="hidden sm:flex items-center justify-between font-sign font-extrabold text-xs tracking-[0.1em] uppercase text-sign-mute px-3">Destino<span class="font-sans normal-case tracking-normal font-medium text-[11px]">exemplos ilustrativos</span></p>
+                            <p class="hidden sm:flex items-center justify-between font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute px-3">Destino<span class="normal-case tracking-normal">exemplos ilustrativos</span></p>
                         </div>
                         <ol class="route-list space-y-1.5" role="list">
-                        <li class="route-row is-active grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="cyan">
-                            <button type="button" class="route-q text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="true">
-                                <span class="sr-only">Exemplo de pergunta: </span>“Como redefino a senha da VPN?”
+                        <li class="route-row is-active grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="cyan" data-code="RT-01" data-tone-text="text-sign-cyan">
+                            <button type="button" class="route-q flex items-baseline gap-3 text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="true">
+                                <span class="route-code font-mono text-[11px] tracking-tight shrink-0" aria-hidden="true">RT-01</span>
+                                <span><span class="sr-only">Exemplo de pergunta: </span>“Como redefino a senha da VPN?”</span>
                             </button>
                             <span class="route-link flex items-center justify-center" aria-hidden="true">
                                 <span class="route-rail"></span>
@@ -83,13 +83,14 @@
                                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5v-15Z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M8 7h8M8 11h6"/></svg>
                                 <span class="min-w-0">
                                     <span class="block font-sign font-bold text-[0.95rem] leading-tight">Resposta da base de conhecimento</span>
-                                    <span class="route-sub block text-xs leading-snug mt-0.5">Direto dos documentos da empresa</span>
+                                    <span class="route-sub block font-mono text-[11px] leading-snug mt-1">Direto dos documentos da empresa</span>
                                 </span>
                             </span>
                         </li>
-                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="cyan">
-                            <button type="button" class="route-q text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
-                                <span class="sr-only">Exemplo de pergunta: </span>“O sistema de faturamento está fora do ar.”
+                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="cyan" data-code="RT-02" data-tone-text="text-sign-cyan">
+                            <button type="button" class="route-q flex items-baseline gap-3 text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
+                                <span class="route-code font-mono text-[11px] tracking-tight shrink-0" aria-hidden="true">RT-02</span>
+                                <span><span class="sr-only">Exemplo de pergunta: </span>“O sistema de faturamento está fora do ar.”</span>
                             </button>
                             <span class="route-link flex items-center justify-center" aria-hidden="true">
                                 <span class="route-rail"></span>
@@ -99,13 +100,14 @@
                                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-3a2 2 0 0 0 0-4V7Z"/><path d="M9 9h6M9 15h6"/></svg>
                                 <span class="min-w-0">
                                     <span class="block font-sign font-bold text-[0.95rem] leading-tight">Chamado na fila certa</span>
-                                    <span class="route-sub block text-xs leading-snug mt-0.5">Triado e aberto no ITSM</span>
+                                    <span class="route-sub block font-mono text-[11px] leading-snug mt-1">Triado e aberto no ITSM</span>
                                 </span>
                             </span>
                         </li>
-                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="amber">
-                            <button type="button" class="route-q text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
-                                <span class="sr-only">Exemplo de pergunta: </span>“Também estou sem acesso ao faturamento.”
+                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="amber" data-code="RT-03" data-tone-text="text-sign-amber">
+                            <button type="button" class="route-q flex items-baseline gap-3 text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
+                                <span class="route-code font-mono text-[11px] tracking-tight shrink-0" aria-hidden="true">RT-03</span>
+                                <span><span class="sr-only">Exemplo de pergunta: </span>“Também estou sem acesso ao faturamento.”</span>
                             </button>
                             <span class="route-link flex items-center justify-center" aria-hidden="true">
                                 <span class="route-rail"></span>
@@ -115,13 +117,14 @@
                                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7 4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 0 12"/></svg>
                                 <span class="min-w-0">
                                     <span class="block font-sign font-bold text-[0.95rem] leading-tight">Chamado já existe</span>
-                                    <span class="route-sub block text-xs leading-snug mt-0.5">Vinculado ao chamado aberto</span>
+                                    <span class="route-sub block font-mono text-[11px] leading-snug mt-1">Vinculado ao chamado aberto</span>
                                 </span>
                             </span>
                         </li>
-                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="indigo">
-                            <button type="button" class="route-q text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
-                                <span class="sr-only">Exemplo de pergunta: </span>“Qual o estoque do item 4410 na filial Campinas?”
+                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="indigo" data-code="RT-04" data-tone-text="text-sign-indigo">
+                            <button type="button" class="route-q flex items-baseline gap-3 text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
+                                <span class="route-code font-mono text-[11px] tracking-tight shrink-0" aria-hidden="true">RT-04</span>
+                                <span><span class="sr-only">Exemplo de pergunta: </span>“Qual o estoque do item 4410 na filial Campinas?”</span>
                             </button>
                             <span class="route-link flex items-center justify-center" aria-hidden="true">
                                 <span class="route-rail"></span>
@@ -131,13 +134,14 @@
                                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13"/><path d="M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>
                                 <span class="min-w-0">
                                     <span class="block font-sign font-bold text-[0.95rem] leading-tight">Consulta ao ERP</span>
-                                    <span class="route-sub block text-xs leading-snug mt-0.5">Dado atual, sem abrir o sistema</span>
+                                    <span class="route-sub block font-mono text-[11px] leading-snug mt-1">Dado atual, sem abrir o sistema</span>
                                 </span>
                             </span>
                         </li>
-                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="indigo">
-                            <button type="button" class="route-q text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
-                                <span class="sr-only">Exemplo de pergunta: </span>“Preciso aprovar a compra de 20 notebooks.”
+                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="indigo" data-code="RT-05" data-tone-text="text-sign-indigo">
+                            <button type="button" class="route-q flex items-baseline gap-3 text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
+                                <span class="route-code font-mono text-[11px] tracking-tight shrink-0" aria-hidden="true">RT-05</span>
+                                <span><span class="sr-only">Exemplo de pergunta: </span>“Preciso aprovar a compra de 20 notebooks.”</span>
                             </button>
                             <span class="route-link flex items-center justify-center" aria-hidden="true">
                                 <span class="route-rail"></span>
@@ -147,13 +151,14 @@
                                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m8 12 3 3 5-6"/></svg>
                                 <span class="min-w-0">
                                     <span class="block font-sign font-bold text-[0.95rem] leading-tight">Aprovação no Teams</span>
-                                    <span class="route-sub block text-xs leading-snug mt-0.5">Pede o OK do gestor antes de agir</span>
+                                    <span class="route-sub block font-mono text-[11px] leading-snug mt-1">Pede o OK do gestor antes de agir</span>
                                 </span>
                             </span>
                         </li>
-                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="amber">
-                            <button type="button" class="route-q text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
-                                <span class="sr-only">Exemplo de pergunta: </span>“Qual vai ser a cotação do dólar amanhã?”
+                        <li class="route-row grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_3.5rem_minmax(0,1fr)] items-stretch gap-2 sm:gap-0" data-tone="amber" data-code="RT-06" data-tone-text="text-sign-amber">
+                            <button type="button" class="route-q flex items-baseline gap-3 text-left rounded-md px-4 py-3 text-sm leading-snug text-sign-mute hover:text-sign-text transition-colors" aria-pressed="false">
+                                <span class="route-code font-mono text-[11px] tracking-tight shrink-0" aria-hidden="true">RT-06</span>
+                                <span><span class="sr-only">Exemplo de pergunta: </span>“Qual vai ser a cotação do dólar amanhã?”</span>
                             </button>
                             <span class="route-link flex items-center justify-center" aria-hidden="true">
                                 <span class="route-rail"></span>
@@ -163,15 +168,16 @@
                                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m6 18 12-12"/></svg>
                                 <span class="min-w-0">
                                     <span class="block font-sign font-bold text-[0.95rem] leading-tight">Fora do escopo</span>
-                                    <span class="route-sub block text-xs leading-snug mt-0.5">Avisa que não pode responder</span>
+                                    <span class="route-sub block font-mono text-[11px] leading-snug mt-1">Avisa que não pode responder</span>
                                 </span>
                             </span>
                         </li>
                         </ol>
+                        <p class="route-log font-mono text-xs text-sign-mute mt-3 mx-1 px-3 pt-3 border-t border-sign-line truncate" aria-hidden="true"><span class="text-sign-cyan">&gt;</span> <span data-log-code>RT-01</span> · destino: <span data-log-dest class="text-sign-cyan">Resposta da base de conhecimento</span><span class="caret"></span></p>
                         <p class="route-status sr-only" aria-live="polite"></p>
                     </div>
-                    <p class="mt-3 text-xs text-slate-400">Clique numa pergunta para ver para onde o agente leva.</p>
-                    <p class="sm:hidden mt-4 text-sm text-slate-400">Agentes construídos no Microsoft Copilot Studio, dentro do seu Microsoft 365.</p>
+                    <p class="mt-3 font-mono text-[11px] text-slate-400">Clique numa pergunta para ver para onde o agente leva.</p>
+                    <p class="sm:hidden mt-4 font-mono text-xs text-slate-400">Agentes construídos no Microsoft Copilot Studio, dentro do seu Microsoft 365.</p>
                 </div>
             </div>
         </section>
@@ -191,12 +197,12 @@
                     </header>
                     <div class="flex flex-col flex-grow px-6 pt-5 pb-6">
                         <p class="text-sign-mute leading-relaxed">Responde dúvidas da equipe sobre políticas, RH, TI e processos, a partir dos documentos da empresa.</p>
-                        <p class="mt-5 font-sign font-bold text-xs tracking-[0.08em] uppercase text-sign-mute">Exemplo</p>
+                        <p class="mt-5 font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute">Exemplo</p>
                         <p class="mt-1 text-sign-text leading-snug">“Qual o procedimento para pedir reembolso de despesas?”</p>
                         <div class="mt-auto pt-6 flex items-end justify-between gap-4">
                             <div>
-                                <p class="font-sign font-bold text-xs tracking-[0.08em] uppercase text-sign-mute mb-2">Onde roda</p>
-                                <ul class="flex flex-wrap gap-1.5"><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">Teams</li><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">SharePoint</li></ul>
+                                <p class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute mb-2">Onde roda</p>
+                                <ul class="flex flex-wrap gap-1.5"><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">Teams</li><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">SharePoint</li></ul>
                             </div>
                             <svg class="w-12 h-6 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         </div>
@@ -209,12 +215,12 @@
                     </header>
                     <div class="flex flex-col flex-grow px-6 pt-5 pb-6">
                         <p class="text-sign-mute leading-relaxed">O gestor pergunta em linguagem natural e o agente busca a resposta no ERP, no CRM ou no Power BI.</p>
-                        <p class="mt-5 font-sign font-bold text-xs tracking-[0.08em] uppercase text-sign-mute">Exemplo</p>
+                        <p class="mt-5 font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute">Exemplo</p>
                         <p class="mt-1 text-sign-text leading-snug">“Quanto faturamos com o cliente X neste trimestre?”</p>
                         <div class="mt-auto pt-6 flex items-end justify-between gap-4">
                             <div>
-                                <p class="font-sign font-bold text-xs tracking-[0.08em] uppercase text-sign-mute mb-2">Onde roda</p>
-                                <ul class="flex flex-wrap gap-1.5"><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">Teams</li><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">ERP</li><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">Power BI</li></ul>
+                                <p class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute mb-2">Onde roda</p>
+                                <ul class="flex flex-wrap gap-1.5"><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">Teams</li><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">ERP</li><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">Power BI</li></ul>
                             </div>
                             <svg class="w-12 h-6 shrink-0 text-sign-indigo" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         </div>
@@ -227,12 +233,12 @@
                     </header>
                     <div class="flex flex-col flex-grow px-6 pt-5 pb-6">
                         <p class="text-sign-mute leading-relaxed">Abre chamados, registra pedidos e dispara aprovações, com o OK de uma pessoa antes de agir.</p>
-                        <p class="mt-5 font-sign font-bold text-xs tracking-[0.08em] uppercase text-sign-mute">Exemplo</p>
+                        <p class="mt-5 font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute">Exemplo</p>
                         <p class="mt-1 text-sign-text leading-snug">“Abra um chamado para trocar o meu monitor.”</p>
                         <div class="mt-auto pt-6 flex items-end justify-between gap-4">
                             <div>
-                                <p class="font-sign font-bold text-xs tracking-[0.08em] uppercase text-sign-mute mb-2">Onde roda</p>
-                                <ul class="flex flex-wrap gap-1.5"><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">Teams</li><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">Power Automate</li><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">ITSM</li></ul>
+                                <p class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute mb-2">Onde roda</p>
+                                <ul class="flex flex-wrap gap-1.5"><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">Teams</li><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">Power Automate</li><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">ITSM</li></ul>
                             </div>
                             <svg class="w-12 h-6 shrink-0 text-sign-indigo" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         </div>
@@ -245,12 +251,12 @@
                     </header>
                     <div class="flex flex-col flex-grow px-6 pt-5 pb-6">
                         <p class="text-sign-mute leading-relaxed">Atende clientes no site ou em outros canais, responde as perguntas frequentes e encaminha o que precisa de uma pessoa.</p>
-                        <p class="mt-5 font-sign font-bold text-xs tracking-[0.08em] uppercase text-sign-mute">Exemplo</p>
+                        <p class="mt-5 font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute">Exemplo</p>
                         <p class="mt-1 text-sign-text leading-snug">“Qual é o status do meu pedido?”</p>
                         <div class="mt-auto pt-6 flex items-end justify-between gap-4">
                             <div>
-                                <p class="font-sign font-bold text-xs tracking-[0.08em] uppercase text-sign-mute mb-2">Onde roda</p>
-                                <ul class="flex flex-wrap gap-1.5"><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">Site</li><li class="text-xs font-medium px-2 py-1 rounded bg-sign-line text-sign-text">Canais externos</li></ul>
+                                <p class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute mb-2">Onde roda</p>
+                                <ul class="flex flex-wrap gap-1.5"><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">Site</li><li class="font-mono text-[11px] px-2 py-1 rounded bg-sign-line text-sign-text">Canais externos</li></ul>
                             </div>
                             <svg class="w-12 h-6 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
                         </div>
@@ -272,46 +278,48 @@
                     <p class="text-slate-400 leading-relaxed">Criamos um agente que responde as dúvidas a partir de uma base de conhecimento, faz a triagem para abrir o chamado correto e evita a abertura de chamados duplicados.</p>
                 </div>
                 <div class="lg:col-span-7 relative lg:pt-2">
-                    <div class="rounded-md bg-sign-panel text-sign-text p-6 lg:mr-16">
-                        <p class="font-sign font-extrabold text-xs tracking-[0.1em] uppercase text-sign-mute mb-2">Antes</p>
-                        <ul role="list">
-                            <li class="grid grid-cols-[minmax(0,1fr)_2.5rem_minmax(0,1fr)] items-center gap-2 py-3 border-t border-sign-line first:border-t-0">
-                                <span class="text-sm text-sign-mute leading-snug">Dúvida simples</span>
-                                <span class="flex justify-center"><svg class="w-8 h-4 text-sign-amber" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
-                                <span class="text-sm text-sign-text font-medium leading-snug">Chamado aberto para o N1</span>
-                            </li>
-                            <li class="grid grid-cols-[minmax(0,1fr)_2.5rem_minmax(0,1fr)] items-center gap-2 py-3 border-t border-sign-line first:border-t-0">
-                                <span class="text-sm text-sign-mute leading-snug">Problema real</span>
-                                <span class="flex justify-center"><svg class="w-8 h-4 text-sign-amber" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
-                                <span class="text-sm text-sign-text font-medium leading-snug">Chamado sem triagem</span>
-                            </li>
-                            <li class="grid grid-cols-[minmax(0,1fr)_2.5rem_minmax(0,1fr)] items-center gap-2 py-3 border-t border-sign-line first:border-t-0">
-                                <span class="text-sm text-sign-mute leading-snug">Problema já reportado</span>
-                                <span class="flex justify-center"><svg class="w-8 h-4 text-sign-amber" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
-                                <span class="text-sm text-sign-text font-medium leading-snug">Outro chamado igual</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="rounded-md bg-sign-ink border border-sign-line text-sign-text p-6 lg:ml-16 -mt-2 lg:-mt-6 relative">
-                        <p class="font-sign font-extrabold text-xs tracking-[0.1em] uppercase text-sign-cyan mb-2">Com o agente</p>
-                        <ul role="list">
-                            <li class="grid grid-cols-[minmax(0,1fr)_2.5rem_minmax(0,1fr)] items-center gap-2 py-3 border-t border-sign-line first:border-t-0">
-                                <span class="text-sm text-sign-mute leading-snug">Dúvida simples</span>
-                                <span class="flex justify-center"><svg class="w-8 h-4 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
-                                <span class="text-sm text-sign-text font-medium leading-snug">Resposta da base de conhecimento</span>
-                            </li>
-                            <li class="grid grid-cols-[minmax(0,1fr)_2.5rem_minmax(0,1fr)] items-center gap-2 py-3 border-t border-sign-line first:border-t-0">
-                                <span class="text-sm text-sign-mute leading-snug">Problema real</span>
-                                <span class="flex justify-center"><svg class="w-8 h-4 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
-                                <span class="text-sm text-sign-text font-medium leading-snug">Chamado correto, já triado</span>
-                            </li>
-                            <li class="grid grid-cols-[minmax(0,1fr)_2.5rem_minmax(0,1fr)] items-center gap-2 py-3 border-t border-sign-line first:border-t-0">
-                                <span class="text-sm text-sign-mute leading-snug">Problema já reportado</span>
-                                <span class="flex justify-center"><svg class="w-5 h-5 text-sign-amber" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7 4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 0 12"/></svg></span>
-                                <span class="text-sm text-sign-text font-medium leading-snug">Vinculado ao chamado aberto</span>
-                            </li>
-                        </ul>
-                    </div>
+                    <figure class="rounded-md bg-sign-panel text-sign-text p-5 sm:p-6 lg:mr-16">
+                        <figcaption class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-mute mb-4">Antes</figcaption>
+                        <div class="flow-grid grid gap-y-2" role="img" aria-label="Antes: dúvidas, problemas novos e problemas já reportados viravam chamados para o N1, sem filtro e com duplicados.">
+                            <span class="rounded-md bg-sign-line px-3 py-2.5 text-sm text-sign-mute leading-snug" style="grid-column:1;grid-row:1">Dúvida simples</span>
+                            <span class="flow-merge is-first" style="grid-column:2;grid-row:1" aria-hidden="true"></span>
+                            <span class="rounded-md bg-sign-line px-3 py-2.5 text-sm text-sign-mute leading-snug" style="grid-column:1;grid-row:2">Problema novo</span>
+                            <span class="flow-merge" style="grid-column:2;grid-row:2" aria-hidden="true"></span>
+                            <span class="rounded-md bg-sign-line px-3 py-2.5 text-sm text-sign-mute leading-snug" style="grid-column:1;grid-row:3">Problema já reportado</span>
+                            <span class="flow-merge is-last" style="grid-column:2;grid-row:3" aria-hidden="true"></span>
+                            <div class="flex items-center gap-1.5" style="grid-column:3;grid-row:1 / span 3;align-self:center">
+                                <svg class="w-6 h-3 shrink-0 text-sign-amber" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg>
+                                <p class="rounded-md px-3 py-2.5 bg-sign-amber text-sign-ink">
+                                    <span class="block font-sign font-bold text-[0.95rem] leading-tight">Chamado para o N1</span>
+                                    <span class="block font-mono text-[11px] leading-snug mt-1 opacity-80">sem filtro, inclusive duplicados</span>
+                                </p>
+                            </div>
+                        </div>
+                    </figure>
+                    <figure class="rounded-md bg-sign-ink border border-sign-line text-sign-text p-5 sm:p-6 lg:ml-16 -mt-2 lg:-mt-6 relative">
+                        <figcaption class="font-mono text-[11px] tracking-[0.08em] uppercase text-sign-cyan mb-4">Com o agente</figcaption>
+                        <div class="flow-grid grid gap-y-2" role="img" aria-label="Com o agente: o pedido passa pelo agente de triagem. Dúvida recebe resposta da base de conhecimento, problema novo vira chamado correto e triado, e problema já reportado é vinculado ao chamado aberto.">
+                            <div class="flow-node rounded-md border-2 border-sign-cyan bg-sign-panel px-3 py-3" style="grid-column:1;grid-row:1 / span 3;align-self:center">
+                                <span class="block font-mono text-[11px] text-sign-mute leading-snug">pedido do usuário</span>
+                                <span class="flex items-center gap-2 mt-1.5 font-sign font-bold text-[0.95rem] leading-tight text-sign-text"><svg class="w-4 h-4 shrink-0 text-sign-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Agente de triagem</span>
+                            </div>
+                            <span class="flow-branch is-first" style="grid-column:2;grid-row:1" aria-hidden="true"><svg class="w-7 h-3.5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
+                            <p class="rounded-md px-3 py-2.5 bg-sign-cyan text-sign-ink" style="grid-column:3;grid-row:1">
+                                <span class="block font-mono text-[11px] leading-snug opacity-75">se for dúvida</span>
+                                <span class="flex items-center gap-2 mt-0.5 font-sign font-bold text-[0.95rem] leading-tight"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5v-15Z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M8 7h8M8 11h6"/></svg>Resposta da base</span>
+                            </p>
+                            <span class="flow-branch" style="grid-column:2;grid-row:2" aria-hidden="true"><svg class="w-7 h-3.5 shrink-0 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
+                            <p class="rounded-md px-3 py-2.5 bg-sign-cyan text-sign-ink" style="grid-column:3;grid-row:2">
+                                <span class="block font-mono text-[11px] leading-snug opacity-75">se for problema novo</span>
+                                <span class="flex items-center gap-2 mt-0.5 font-sign font-bold text-[0.95rem] leading-tight"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-3a2 2 0 0 0 0-4V7Z"/><path d="M9 9h6M9 15h6"/></svg>Chamado correto, triado</span>
+                            </p>
+                            <span class="flow-branch is-last" style="grid-column:2;grid-row:3" aria-hidden="true"><svg class="w-7 h-3.5 shrink-0 text-sign-amber" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></span>
+                            <p class="rounded-md px-3 py-2.5 bg-sign-amber text-sign-ink" style="grid-column:3;grid-row:3">
+                                <span class="block font-mono text-[11px] leading-snug opacity-75">se já foi reportado</span>
+                                <span class="flex items-center gap-2 mt-0.5 font-sign font-bold text-[0.95rem] leading-tight"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7 4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 0 12"/></svg>Vincula ao chamado aberto</span>
+                            </p>
+                        </div>
+                    </figure>
                 </div>
             </div>
         </section>
@@ -370,32 +378,32 @@
                 </div>
                 <dl class="lg:col-span-8 rounded-md bg-sign-panel text-sign-text">
                         <div class="grid grid-cols-1 sm:grid-cols-[14rem_minmax(0,1fr)_auto] items-center gap-1 sm:gap-6 px-6 py-4 border-t border-sign-line first:border-t-0">
-                            <dt class="font-sign font-bold text-sign-text">Microsoft Teams</dt>
+                            <dt class="font-mono text-sm font-medium text-sign-text">Microsoft Teams</dt>
                             <dd class="text-sm text-sign-mute">Onde a equipe conversa com o agente.</dd>
                             <dd class="hidden sm:block"><svg class="w-8 h-4 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></dd>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-[14rem_minmax(0,1fr)_auto] items-center gap-1 sm:gap-6 px-6 py-4 border-t border-sign-line first:border-t-0">
-                            <dt class="font-sign font-bold text-sign-text">SharePoint</dt>
+                            <dt class="font-mono text-sm font-medium text-sign-text">SharePoint</dt>
                             <dd class="text-sm text-sign-mute">A base de conhecimento, com os documentos da empresa.</dd>
                             <dd class="hidden sm:block"><svg class="w-8 h-4 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></dd>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-[14rem_minmax(0,1fr)_auto] items-center gap-1 sm:gap-6 px-6 py-4 border-t border-sign-line first:border-t-0">
-                            <dt class="font-sign font-bold text-sign-text">Site da empresa</dt>
+                            <dt class="font-mono text-sm font-medium text-sign-text">Site da empresa</dt>
                             <dd class="text-sm text-sign-mute">Atendimento a clientes, fora do horário inclusive.</dd>
                             <dd class="hidden sm:block"><svg class="w-8 h-4 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></dd>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-[14rem_minmax(0,1fr)_auto] items-center gap-1 sm:gap-6 px-6 py-4 border-t border-sign-line first:border-t-0">
-                            <dt class="font-sign font-bold text-sign-text">Power Automate</dt>
+                            <dt class="font-mono text-sm font-medium text-sign-text">Power Automate</dt>
                             <dd class="text-sm text-sign-mute">As ações: chamados, pedidos e aprovações.</dd>
                             <dd class="hidden sm:block"><svg class="w-8 h-4 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></dd>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-[14rem_minmax(0,1fr)_auto] items-center gap-1 sm:gap-6 px-6 py-4 border-t border-sign-line first:border-t-0">
-                            <dt class="font-sign font-bold text-sign-text">ERP, CRM e ITSM</dt>
+                            <dt class="font-mono text-sm font-medium text-sign-text">ERP, CRM e ITSM</dt>
                             <dd class="text-sm text-sign-mute">Consulta e registro por meio de conectores.</dd>
                             <dd class="hidden sm:block"><svg class="w-8 h-4 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></dd>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-[14rem_minmax(0,1fr)_auto] items-center gap-1 sm:gap-6 px-6 py-4 border-t border-sign-line first:border-t-0">
-                            <dt class="font-sign font-bold text-sign-text">Power BI</dt>
+                            <dt class="font-mono text-sm font-medium text-sign-text">Power BI</dt>
                             <dd class="text-sm text-sign-mute">Indicadores e dados para responder perguntas de gestão.</dd>
                             <dd class="hidden sm:block"><svg class="w-8 h-4 text-sign-cyan" viewBox="0 0 48 24" aria-hidden="true"><use href="#seta"/></svg></dd>
                         </div>
@@ -519,6 +527,7 @@
             if (!board) return;
             const rows = [...board.querySelectorAll('.route-row')];
             const status = board.querySelector('.route-status');
+            const log = board.querySelector('.route-log');
             const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             let current = 0, timer = null, userPicked = false, visible = true;
 
@@ -532,6 +541,13 @@
                     if (on) dest.className += ' ' + dest.dataset.lit;
                 });
                 current = i;
+                const row = rows[i];
+                if (log) {
+                    log.querySelector('[data-log-code]').textContent = row.dataset.code;
+                    const d = log.querySelector('[data-log-dest]');
+                    d.textContent = row.querySelector('.route-dest .font-sign').textContent;
+                    d.className = row.dataset.toneText;
+                }
                 if (announce && status) {
                     const d = rows[i].querySelector('.route-dest .font-sign').textContent;
                     status.textContent = 'Destino: ' + d;
